@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brief de marca · Francielly Leão</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#171714;--paper:#f2efe8;--paper2:#e7e2d7;--acid:#e8ff61;--coral:#ff674d;--violet:#9d83ff;--aqua:#58dfcf;
+  --bg:var(--paper);--surface:#faf8f3;--text:var(--ink);--soft:rgba(23,23,20,.64);--faint:rgba(23,23,20,.42);--line:rgba(23,23,20,.16);
+  --field:#fffdf8;--chip:#fffdf8;--chipOn:var(--ink);--chipOnText:var(--paper);--btn:var(--ink);--btnText:var(--paper);
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;--sans:"DM Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  color-scheme:light;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#171714;--surface:#201f1b;--text:#f2efe8;--soft:rgba(242,239,232,.68);--faint:rgba(242,239,232,.42);--line:rgba(242,239,232,.16);
+  --field:#1c1b18;--chip:#201f1b;--chipOn:var(--acid);--chipOnText:#171714;--btn:var(--acid);--btnText:#171714;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#171714;--surface:#201f1b;--text:#f2efe8;--soft:rgba(242,239,232,.68);--faint:rgba(242,239,232,.42);--line:rgba(242,239,232,.16);
+  --field:#1c1b18;--chip:#201f1b;--chipOn:var(--acid);--chipOnText:#171714;--btn:var(--acid);--btnText:#171714;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*:before,*:after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+button,input,textarea{font:inherit;color:inherit}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top-in{max-width:880px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:12px}
+.mark{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--acid);color:#171714;font-size:12px;font-weight:700;letter-spacing:-.04em;text-decoration:none}
+.who{font-size:14px;font-weight:600;line-height:1.2}
+.who small{display:block;font-weight:500;color:var(--faint);font-size:12px}
+.count{margin-left:auto;font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums}
+.bar{display:flex;gap:4px;max-width:880px;margin:0 auto;padding:0 20px 12px}
+.bar span{flex:1;height:4px;border-radius:4px;background:var(--line);transition:background .3s}
+.bar span.on{background:var(--text)}
+
+main{max-width:880px;margin:0 auto;padding:0 20px 120px}
+
+/* Step header: the one bold moment */
+.head{position:relative;margin:24px 0 32px;padding:34px 28px 30px;border-radius:28px;overflow:hidden;color:#171714}
+.head .n{font-family:var(--serif);font-size:clamp(70px,14vw,120px);line-height:.8;position:absolute;right:22px;top:18px;opacity:.22}
+.head h1{position:relative;margin:0;max-width:15ch;font-family:var(--serif);font-weight:400;font-size:clamp(40px,7vw,68px);line-height:.95;letter-spacing:-.02em}
+.head p{position:relative;margin:16px 0 0;max-width:52ch;font-size:15.5px;line-height:1.55;color:rgba(23,23,20,.74)}
+.c-acid{background:var(--acid)}.c-aqua{background:var(--aqua)}.c-violet{background:var(--violet)}.c-coral{background:var(--coral)}.c-paper{background:var(--paper2)}
+
+.q{margin:0 0 34px}
+.q label.t,.q .t{display:block;font-size:18px;font-weight:600;line-height:1.3;letter-spacing:-.015em;margin-bottom:4px}
+.q .h{margin:0 0 12px;color:var(--soft);font-size:14.5px;max-width:62ch}
+.opt{font-weight:500;color:var(--faint);font-size:13px;margin-left:6px}
+input[type=text],input[type=email],input[type=tel],textarea{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--field);font-size:16px;line-height:1.5;transition:border-color .2s}
+input:focus,textarea:focus{outline:none;border-color:var(--text)}
+textarea{min-height:110px;resize:vertical}
+::placeholder{color:var(--faint)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.two .sub{font-size:13px;color:var(--soft);margin:0 0 6px;font-weight:600}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:10px 15px;border:1px solid var(--line);border-radius:999px;background:var(--chip);font-size:14.5px;font-weight:500;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.chip[aria-pressed="true"]{background:var(--chipOn);color:var(--chipOnText);border-color:var(--chipOn)}
+
+.sliders{display:grid;gap:22px}
+.sl{display:grid;grid-template-columns:1fr 2fr 1fr;align-items:center;gap:14px}
+.sl span{font-family:var(--serif);font-size:22px;line-height:1}
+.sl span:last-child{text-align:right}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:4px;border-radius:4px;background:var(--line);margin:0}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--text);border:4px solid var(--bg);box-shadow:0 0 0 1px var(--text);cursor:grab}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--text);border:4px solid var(--bg);cursor:grab}
+
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+.nav-in{max-width:880px;margin:0 auto;padding:12px 20px;display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;border:1px solid var(--btn);background:var(--btn);color:var(--btnText);font-weight:600;font-size:15.5px;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--text);border-color:var(--line)}
+.btn.grow{flex:1}
+.saved{font-size:12.5px;color:var(--faint);margin-right:auto}
+
+/* intro */
+.intro{padding:36px 0 10px}
+.intro h1{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(54px,11vw,104px);line-height:.88;letter-spacing:-.03em}
+.intro h1 i{color:var(--coral)}
+.intro p.lead{max-width:56ch;margin:24px 0 0;font-size:17.5px;color:var(--soft)}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:34px 0 8px}
+.how div{padding:18px;border:1px solid var(--line);border-radius:20px;background:var(--surface)}
+.how b{display:block;font-family:var(--serif);font-weight:400;font-size:30px;line-height:1}
+.how span{font-size:14px;color:var(--soft)}
+
+/* review */
+.rv{border-top:1px solid var(--line)}
+.rv section{padding:18px 0;border-bottom:1px solid var(--line)}
+.rv h3{margin:0 0 10px;font-family:var(--serif);font-weight:400;font-size:28px;line-height:1}
+.rv h3 button{float:right;font-family:var(--sans);font-size:13px;font-weight:600;background:none;border:0;color:var(--soft);text-decoration:underline;cursor:pointer;padding:6px 0}
+.rv dl{margin:0;display:grid;gap:10px}
+.rv dt{font-size:13px;color:var(--faint)}
+.rv dd{margin:0;font-size:15px;white-space:pre-wrap}
+.rv .empty{color:var(--faint);font-size:14px}
+.send{display:grid;gap:10px;margin:28px 0 0}
+.send .row{display:flex;gap:10px;flex-wrap:wrap}
+.send .row .btn{flex:1;min-width:160px}
+.msg{min-height:22px;margin-top:10px;font-size:14px;color:var(--soft)}
+.warn{padding:14px 16px;border-radius:16px;background:var(--coral);color:#171714;font-size:14.5px;margin-bottom:12px}
+.thanks{margin-top:22px;font-family:var(--serif);font-size:26px;line-height:1.1}
+
+@media (max-width:620px){
+  .two{grid-template-columns:1fr}
+  .how{grid-template-columns:1fr}
+  .head{padding:28px 22px 24px;border-radius:24px}
+  .sl{grid-template-columns:1fr 1fr;row-gap:8px}
+  .sl input{grid-column:1/-1;grid-row:2}
+  .btn{padding:0 18px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <span class="mark" aria-hidden="true">FL</span>
+    <div class="who">Brief de marca<small>Francielly Leão · Brand Designer</small></div>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="bar" id="bar" aria-hidden="true"></div>
+</header>
+<main id="main" tabindex="-1"></main>
+<nav class="nav" aria-label="Navegação do brief"><div class="nav-in" id="nav"></div></nav>
+
+<script>
+const WHATS="5547984490891", EMAIL="francielyleao.designer@gmail.com", KEY="fl-brief-marca-v1";
+
+const STEPS=[
+ {id:"base",color:"c-acid",title:"Pra começar",intro:"O básico sobre vocês e o tipo de projeto.",qs:[
+  {k:"marca",t:"Qual o nome da marca?",type:"text",ph:"Mesmo que ainda seja provisório"},
+  {k:"contato",t:"Seu nome e como falo com você",type:"pair",a:{k:"nome",l:"Nome",ph:"Seu nome"},b:{k:"fone",l:"WhatsApp ou e-mail",ph:"(00) 00000-0000"}},
+  {k:"oque",t:"O que vocês fazem, em uma frase?",h:"Do jeito que você explicaria pra um amigo, sem frase de site.",type:"area",ph:"Ex.: Vendemos tábuas e facas artesanais pra quem gosta de churrasco."},
+  {k:"tipo",t:"Que tipo de projeto é?",type:"one",o:["Marca nova","Rebranding (mudar a marca atual)","Ajuste na marca atual","Submarca ou nova linha","Ainda não sei"]},
+  {k:"tempo",t:"Há quanto tempo a empresa existe?",type:"one",o:["Ainda vai lançar","Menos de 1 ano","1 a 5 anos","Mais de 5 anos"]}
+ ]},
+ {id:"motivo",color:"c-aqua",title:"Por que agora",intro:"Entender o que motivou o projeto me ajuda a resolver o problema certo, não só a fazer um logo bonito.",qs:[
+  {k:"porque",t:"O que fez vocês buscarem esse projeto agora?",type:"area",ph:"Ex.: vamos abrir uma loja física, a marca atual parece amadora, mudamos de público…"},
+  {k:"atual",t:"Se já existe uma marca, o que não funciona mais nela?",opt:true,type:"area",ph:"Pode ser sensação, reclamação de cliente, algo que incomoda vocês"},
+  {k:"manter",t:"E o que vale manter?",opt:true,h:"Nome, cor, símbolo, alguma ideia que as pessoas já reconhecem.",type:"area"},
+  {k:"sucesso",t:"Daqui a um ano, como vocês vão saber que o projeto deu certo?",type:"area",ph:"Ex.: clientes perceberem a gente como premium, conseguir cobrar mais, ter orgulho de mostrar a marca"}
+ ]},
+ {id:"pessoas",color:"c-violet",title:"Pra quem é",intro:"Marca boa fala com alguém específico. Quanto mais real, melhor.",qs:[
+  {k:"cliente",t:"Descreva o cliente ideal como se fosse uma pessoa de verdade",h:"Idade, rotina, o que valoriza, onde passa o tempo, o que faz ele comprar.",type:"area"},
+  {k:"escolha",t:"Por que as pessoas escolhem vocês e não o concorrente?",h:"Se não souber, vale perguntar pra alguns clientes. A resposta costuma surpreender.",type:"area"},
+  {k:"naoquer",t:"Tem algum público que vocês não querem atrair?",opt:true,type:"area"}
+ ]},
+ {id:"essencia",color:"c-coral",title:"Jeito de ser",intro:"Aqui a gente define a personalidade. Não tem resposta certa.",qs:[
+  {k:"existe",t:"Por que a marca existe, além de vender?",type:"area",ph:"O que mudaria no mundo (ou na vida do cliente) se vocês não existissem?"},
+  {k:"palavras",t:"Três palavras que a marca é e três que ela nunca seria",type:"pair",a:{k:"e",l:"A marca é",ph:"Ex.: acolhedora, precisa, ousada"},b:{k:"nunca",l:"A marca nunca seria",ph:"Ex.: fria, infantil, genérica"}},
+  {k:"tom",t:"Arraste pra onde a marca fica",h:"Deixe no meio se for equilibrado.",type:"sliders",o:[["Clássica","Moderna"],["Séria","Divertida"],["Acessível","Exclusiva"],["Discreta","Expressiva"],["Racional","Emocional"]]},
+  {k:"pessoa",t:"Se a marca fosse uma pessoa, como ela seria?",opt:true,h:"Como fala, como se veste, que lugar frequenta.",type:"area"}
+ ]},
+ {id:"mercado",color:"c-paper",title:"Mercado e referências",intro:"Pra entender onde a marca está e pra onde ela pode ir.",qs:[
+  {k:"concorrentes",t:"Quem são os principais concorrentes?",h:"Diga também o que vocês admiram ou não gostam neles. Pode colar links.",type:"area"},
+  {k:"admira",t:"Que marcas vocês admiram, de qualquer segmento? Por quê?",type:"area",ph:"Ex.: Aesop, pela calma e pelo cuidado com os detalhes"},
+  {k:"refs",t:"Referências visuais",opt:true,h:"Links de Pinterest, Instagram, sites. Contem o que chamou atenção em cada uma.",type:"area"}
+ ]},
+ {id:"visual",color:"c-acid",title:"Visual",intro:"Preferências ajudam, mas a direção final sai da estratégia.",qs:[
+  {k:"cores",t:"Tem cores que vocês amam ou que querem evitar?",type:"pair",a:{k:"ama",l:"Amam",ph:"Opcional"},b:{k:"evita",l:"Querem evitar",ph:"Opcional"}},
+  {k:"logo",t:"Que tipo de logo imaginam?",type:"one",o:["Só o nome bem desenhado","Símbolo e nome","Selo ou emblema","Não sei, confio na proposta"]},
+  {k:"obrig",t:"Tem algo obrigatório?",opt:true,h:"Elemento, cor ou palavra que precisa aparecer, ou alguma regra do setor.",type:"area"}
+ ]},
+ {id:"uso",color:"c-aqua",title:"Onde a marca vai viver",intro:"Essa parte define o que eu entrego, pra marca funcionar no dia a dia e não só na apresentação.",qs:[
+  {k:"onde",t:"Onde a marca vai aparecer primeiro?",h:"Pode marcar vários.",type:"many",o:["Instagram e redes","Site ou loja online","Embalagem","Loja física ou fachada","Uniforme","Apresentações","Impressos","App ou produto digital","Eventos","Veículos"]},
+  {k:"quem",t:"Quem vai criar os materiais depois que a marca estiver pronta?",type:"one",o:["Designer interno","Marketing, sem designer","Agência","Eu mesmo(a), no Canva","Ainda não sei"]},
+  {k:"entregas",t:"O que vocês esperam receber?",h:"Marque o que imaginam. A gente ajusta junto na proposta.",type:"many",o:["Logo e versões","Manual de marca","Estratégia e posicionamento","Templates pra redes","Papelaria","Apresentação institucional","Embalagem","Não sei, quero uma sugestão"]}
+ ]},
+ {id:"projeto",color:"c-violet",title:"Prazo e aprovação",intro:"Pra organizar o projeto do jeito certo desde o começo.",qs:[
+  {k:"prazo",t:"Tem alguma data importante?",h:"Lançamento, evento, inauguração. Se não tiver, tudo bem.",type:"text",ph:"Ex.: inauguração em março"},
+  {k:"decide",t:"Quem participa das aprovações?",h:"Saber disso antes evita retrabalho.",type:"text",ph:"Ex.: eu e meu sócio"},
+  {k:"mais",t:"Quer contar mais alguma coisa?",opt:true,type:"area"}
+ ]}
+];
+
+let data={}, step=-1, savedAt=0;
+try{const s=localStorage.getItem(KEY); if(s){const p=JSON.parse(s); data=p.data||{}; step=typeof p.step==="number"?p.step:-1;}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({data,step}));savedAt=Date.now();const el=document.getElementById("saved");if(el)el.textContent="Salvo neste aparelho";}catch(e){}}
+
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const main=document.getElementById("main"), nav=document.getElementById("nav");
+const TOTAL=STEPS.length;
+
+function header(){
+  const bar=document.getElementById("bar");
+  bar.innerHTML=STEPS.map((_,i)=>`<span class="${i<=step&&step>=0||step===TOTAL?"on":""}"></span>`).join("");
+  document.getElementById("count").textContent=step<0?"":step>=TOTAL?"Revisão":`${step+1} de ${TOTAL}`;
+}
+
+function field(q){
+  const v=data[q.k];
+  const label=`<span class="t" id="l-${q.k}">${esc(q.t)}${q.opt?'<span class="opt">opcional</span>':""}</span>${q.h?`<p class="h">${esc(q.h)}</p>`:""}`;
+  if(q.type==="text") return `<div class="q"><label class="t" for="f-${q.k}">${esc(q.t)}${q.opt?'<span class="opt">opcional</span>':""}</label>${q.h?`<p class="h">${esc(q.h)}</p>`:""}<input type="text" id="f-${q.k}" data-k="${q.k}" value="${esc(v)}" placeholder="${esc(q.ph||"")}"></div>`;
+  if(q.type==="area") return `<div class="q"><label class="t" for="f-${q.k}">${esc(q.t)}${q.opt?'<span class="opt">opcional</span>':""}</label>${q.h?`<p class="h">${esc(q.h)}</p>`:""}<textarea id="f-${q.k}" data-k="${q.k}" placeholder="${esc(q.ph||"")}">${esc(v)}</textarea></div>`;
+  if(q.type==="pair"){const o=v||{};return `<div class="q" role="group" aria-labelledby="l-${q.k}">${label}<div class="two">
+    <div><p class="sub"><label for="f-${q.k}-a">${esc(q.a.l)}</label></p><input type="text" id="f-${q.k}-a" data-k="${q.k}" data-p="${q.a.k}" value="${esc(o[q.a.k])}" placeholder="${esc(q.a.ph||"")}"></div>
+    <div><p class="sub"><label for="f-${q.k}-b">${esc(q.b.l)}</label></p><input type="text" id="f-${q.k}-b" data-k="${q.k}" data-p="${q.b.k}" value="${esc(o[q.b.k])}" placeholder="${esc(q.b.ph||"")}"></div></div></div>`;}
+  if(q.type==="one"||q.type==="many"){const sel=q.type==="many"?(v||[]):v;return `<div class="q" role="group" aria-labelledby="l-${q.k}">${label}<div class="chips">${q.o.map(o=>{const on=q.type==="many"?sel.includes(o):sel===o;return `<button type="button" class="chip" data-k="${q.k}" data-m="${q.type}" data-v="${esc(o)}" aria-pressed="${on}">${esc(o)}</button>`}).join("")}</div></div>`;}
+  if(q.type==="sliders"){const o=v||{};return `<div class="q" role="group" aria-labelledby="l-${q.k}">${label}<div class="sliders">${q.o.map(([a,b])=>{const key=a+"|"+b;return `<div class="sl"><span>${esc(a)}</span><input type="range" min="0" max="100" step="1" value="${o[key]??50}" data-k="${q.k}" data-s="${esc(key)}" aria-label="${esc(a)} ou ${esc(b)}"><span>${esc(b)}</span></div>`}).join("")}</div></div>`;}
+}
+
+function render(){
+  header();
+  if(step<0){
+    main.innerHTML=`<section class="intro"><h1>Vamos construir<br>a sua <i>marca.</i></h1>
+      <p class="lead">Essas perguntas me ajudam a entender o negócio por dentro antes de criar qualquer coisa. Responda com calma e com as suas palavras. Respostas sinceras valem mais que respostas bonitas.</p>
+      <div class="how"><div><b>15 min</b><span>mais ou menos, pra responder tudo</span></div><div><b>8 etapas</b><span>dá pra parar e voltar depois, fica salvo neste aparelho</span></div><div><b>1 toque</b><span>no final, pra me enviar pelo WhatsApp ou e-mail</span></div></div></section>`;
+    nav.innerHTML=`<span class="saved"></span><button class="btn grow" id="next">${Object.keys(data).length?"Continuar de onde parei":"Começar"}</button>`;
+    document.getElementById("next").onclick=()=>go(Object.keys(data).length?Math.max(0,Math.min(step,TOTAL-1)):0);
+    return;
+  }
+  if(step>=TOTAL){renderReview();return;}
+  const s=STEPS[step];
+  main.innerHTML=`<div class="head ${s.color}"><span class="n" aria-hidden="true">${step+1}</span><h1>${esc(s.title)}</h1><p>${esc(s.intro)}</p></div>${s.qs.map(field).join("")}`;
+  nav.innerHTML=`<button class="btn ghost" id="back">Voltar</button><span class="saved" id="saved">${savedAt?"Salvo neste aparelho":""}</span><button class="btn" id="next">${step===TOTAL-1?"Revisar respostas":"Próxima"}</button>`;
+  document.getElementById("back").onclick=()=>go(step-1);
+  document.getElementById("next").onclick=()=>go(step+1);
+  bind();
+}
+
+function bind(){
+  main.querySelectorAll("input[type=text],textarea").forEach(el=>el.addEventListener("input",()=>{
+    const k=el.dataset.k;
+    if(el.dataset.p){data[k]=data[k]||{};data[k][el.dataset.p]=el.value;} else data[k]=el.value;
+    save();
+  }));
+  main.querySelectorAll(".chip").forEach(el=>el.addEventListener("click",()=>{
+    const k=el.dataset.k,v=el.dataset.v;
+    if(el.dataset.m==="many"){const a=data[k]||[];data[k]=a.includes(v)?a.filter(x=>x!==v):[...a,v];el.setAttribute("aria-pressed",data[k].includes(v));}
+    else{data[k]=data[k]===v?"":v;el.parentElement.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.v===data[k]));}
+    save();
+  }));
+  main.querySelectorAll("input[type=range]").forEach(el=>el.addEventListener("input",()=>{
+    const k=el.dataset.k;data[k]=data[k]||{};data[k][el.dataset.s]=+el.value;save();
+  }));
+}
+
+function go(n){step=Math.max(-1,Math.min(TOTAL,n));save();render();window.scrollTo(0,0);main.focus({preventScroll:true});}
+
+function answer(q){
+  const v=data[q.k];
+  if(q.type==="pair"){const o=v||{};const a=(o[q.a.k]||"").trim(),b=(o[q.b.k]||"").trim();if(!a&&!b)return "";return `${q.a.l}: ${a||"-"}\n${q.b.l}: ${b||"-"}`;}
+  if(q.type==="many")return (v||[]).join(", ");
+  if(q.type==="sliders"){if(!v)return "";return q.o.map(([a,b])=>{const x=v[a+"|"+b]??50;const w=x<40?a:x>60?b:"Equilibrada";return `${a} / ${b}: ${w}${x<40||x>60?` (${x<40?100-x:x}%)`:""}`}).join("\n");}
+  return (v||"").trim();
+}
+
+function asText(){
+  const nome=(data.contato&&data.contato.nome)||"";
+  let t=`BRIEF DE MARCA · ${data.marca||"(sem nome)"}\nEnviado por ${nome||"-"}\n`;
+  STEPS.forEach((s,i)=>{
+    const rows=s.qs.map(q=>[q.t,answer(q)]).filter(r=>r[1]);
+    if(!rows.length)return;
+    t+=`\n${i+1}. ${s.title.toUpperCase()}\n`;
+    rows.forEach(([q,a])=>{t+=`\n› ${q}\n${a}\n`});
+  });
+  return t;
+}
+
+function renderReview(){
+  const missing=[];
+  if(!(data.marca||"").trim())missing.push("o nome da marca");
+  if(!(data.contato&&(data.contato.nome||"").trim()))missing.push("seu nome");
+  main.innerHTML=`<div class="head c-coral"><h1>Tudo certo?</h1><p>Dá uma olhada nas respostas. Se quiser mudar algo, é só tocar em “Editar”. Depois escolha como me enviar.</p></div>
+  <div class="rv">${STEPS.map((s,i)=>{const rows=s.qs.map(q=>[q.t,answer(q)]);const any=rows.some(r=>r[1]);
+    return `<section><h3>${esc(s.title)}<button type="button" data-go="${i}">Editar</button></h3>${any?`<dl>${rows.filter(r=>r[1]).map(([q,a])=>`<div><dt>${esc(q)}</dt><dd>${esc(a)}</dd></div>`).join("")}</dl>`:`<p class="empty">Nada respondido nesta etapa.</p>`}</section>`}).join("")}</div>
+  <div class="send">${missing.length?`<div class="warn">Falta ${missing.join(" e ")} na primeira etapa, pra eu saber de quem é o brief.</div>`:""}
+    <div class="row"><a class="btn" id="wa" target="_blank" rel="noopener">Enviar pelo WhatsApp</a><a class="btn ghost" id="em" target="_blank" rel="noopener">Enviar por e-mail</a></div>
+    <button class="btn ghost" id="cp" type="button">Copiar respostas</button>
+    <p class="msg" id="msg" role="status"></p>
+  </div>`;
+  const txt=asText();
+  document.getElementById("wa").href=`https://wa.me/${WHATS}?text=${encodeURIComponent(txt)}`;
+  document.getElementById("em").href=`mailto:${EMAIL}?subject=${encodeURIComponent("Brief de marca · "+(data.marca||""))}&body=${encodeURIComponent(txt)}`;
+  ["wa","em"].forEach(id=>document.getElementById(id).addEventListener("click",()=>{document.getElementById("msg").textContent="Obrigada! Assim que eu receber, leio tudo com calma e te chamo pra conversar.";}));
+  document.getElementById("cp").onclick=async()=>{
+    const m=document.getElementById("msg");
+    try{await navigator.clipboard.writeText(txt);m.textContent="Respostas copiadas. Cole numa mensagem pra mim no WhatsApp ou e-mail.";}
+    catch(e){const ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");m.textContent="Respostas copiadas.";}catch(_){m.textContent="Não consegui copiar automaticamente. Use os botões de envio acima.";}ta.remove();}
+  };
+  main.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(+b.dataset.go));
+  nav.innerHTML=`<button class="btn ghost" id="back">Voltar</button><span class="saved">${missing.length?"":"Pronto pra enviar"}</span>`;
+  document.getElementById("back").onclick=()=>go(TOTAL-1);
+}
+
+render();
+</script>
+</body>
+</html>
