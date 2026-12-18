@@ -123,7 +123,7 @@ h1 em,h2 em,h3 em{font-family:var(--serif);font-weight:400;font-style:italic;let
 .jobs{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .jobs li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
 .jobs b{font-weight:500}.jobs span,.jobs em{color:var(--dim);font-size:14px;font-style:normal}.jobs em{grid-column:1/-1}
-@media(max-width:860px){.about .g{grid-template-columns:1fr}.about .ph{max-width:360px}}
+@media(max-width:860px){.about .g{grid-template-columns:1fr}}
 
 /* perguntas */
 .faq{max-width:820px;margin:0 auto}
@@ -148,3 +148,14 @@ footer small{color:var(--dim);font-size:13px}
 
 @media(prefers-reduced-motion:reduce){.blur-in .w,.up{opacity:1;filter:none;transform:none;transition:none}.col,.planet,.work{transform:none!important}}
 @media(max-width:520px){.top .logo{font-size:0;gap:0}.top .wrap{gap:12px}}
+.about .side{display:grid;gap:18px;align-content:start}
+.edu{padding:26px 26px 24px}
+.edu h3{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--acid);margin:0 0 12px}
+.edu h3:not(:first-child){margin-top:22px}
+.edu-list{list-style:none;margin:0;padding:0}
+.edu-list li{display:flex;flex-direction:column;padding:11px 0;border-bottom:1px solid var(--line)}
+.edu-list li:first-child{border-top:1px solid var(--line)}
+.edu-list b{font-weight:500;font-size:15px}.edu-list span{color:var(--dim);font-size:13px}
+.chips-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.chips-list li{padding:6px 11px;border:1px solid var(--line);border-radius:99px;font-size:12.5px;color:var(--mute)}
+@media(max-width:860px){.about .side{max-width:420px}}
