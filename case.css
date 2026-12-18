@@ -1,0 +1,77 @@
+/* Página de projeto */
+.case main{overflow:clip}
+.c-hero{max-width:1400px;margin:auto;padding:110px clamp(24px,5vw,76px) 56px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(240px,.7fr);gap:clamp(32px,6vw,96px);align-items:end}
+.c-back{display:inline-flex;gap:.5rem;align-items:center;margin-bottom:2rem;font-size:.8rem;font-weight:600;text-decoration:none;opacity:.6;transition:opacity .2s}
+.c-back:hover{opacity:1}
+.c-kicker{margin:0 0 1.2rem;font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.c-kicker b{color:var(--acid)}
+.c-hero h1{margin:0;font-size:clamp(3.2rem,7.6vw,7.4rem);line-height:.92;letter-spacing:-.05em;font-weight:500}
+.c-hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.c-hero h1 .w span{display:inline-block;transform:translateY(105%);animation:c-up 1s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*70ms)}
+.c-tag{display:block;margin-top:.9rem;font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(2rem,4.2vw,4rem);line-height:1;letter-spacing:-.03em;color:#cfc4ff;opacity:0;animation:c-fade .9s .45s forwards}
+@keyframes c-up{to{transform:none}}@keyframes c-fade{to{opacity:1}}
+.c-facts{margin:0;border-top:1px solid var(--line);opacity:0;animation:c-fade .9s .6s forwards}
+.c-facts div{display:flex;justify-content:space-between;gap:1rem;padding:.95rem 0;border-bottom:1px solid var(--line);font-size:.85rem}
+.c-facts dt{color:var(--dim)}.c-facts dd{margin:0;font-weight:600;text-align:right}
+
+/* capa que se abre com a rolagem */
+.c-cover{padding:0 clamp(12px,2vw,24px)}
+.c-cover figure{margin:0;overflow:hidden;border-radius:var(--r);aspect-ratio:16/8.5;clip-path:inset(0 var(--ci,7%) 0 var(--ci,7%) round var(--r));will-change:clip-path}
+.c-cover img{height:100%;object-fit:cover;transform:scale(var(--cs,1.18));will-change:transform}
+
+/* texto corrido */
+.c-text{max-width:1400px;margin:auto;padding:clamp(90px,12vw,170px) clamp(24px,5vw,76px);display:grid;grid-template-columns:minmax(200px,.7fr) minmax(0,1.6fr);gap:clamp(32px,6vw,96px)}
+.c-text aside{position:sticky;top:130px;align-self:start}
+.c-text aside p{margin:0 0 .6rem;font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.c-text aside span{display:block;font-size:.85rem;color:var(--mute);line-height:1.6}
+.c-prose{max-width:760px}
+.c-prose .lead{margin:0 0 2.4rem;font-size:clamp(1.5rem,2.4vw,2.2rem);line-height:1.28;letter-spacing:-.025em;font-weight:500}
+.c-prose p{margin:0 0 1.5rem;font-size:clamp(1.05rem,1.2vw,1.2rem);line-height:1.75;color:rgba(244,242,238,.78)}
+.c-prose blockquote{margin:3.2rem 0;padding:0 0 0 1.6rem;border-left:3px solid var(--violet);font-family:var(--serif);font-size:clamp(2rem,3.6vw,3.4rem);line-height:1.02;letter-spacing:-.025em}
+.c-prose .res{margin-top:2.8rem;padding:1.6rem 1.8rem;border-radius:var(--r);background:var(--acid);color:#111;font-size:clamp(1.1rem,1.5vw,1.35rem);line-height:1.5;font-weight:500}
+.c-prose .res small{display:block;margin-bottom:.5rem;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+
+/* imagens no final: rolo lateral fixado (padrão "reel" do Scrolltide AI Studio) */
+.c-gal{position:relative;background:#0b0b0e;color:#fff}
+.c-pin{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;align-items:center}
+.c-intro{flex:none;align-self:stretch;display:flex;flex-direction:column;justify-content:center;width:32vw;padding:0 2.5rem 0 clamp(24px,5vw,76px);position:relative;z-index:2;background:linear-gradient(90deg,#0b0b0e 82%,rgba(11,11,14,0))}
+.c-intro p{margin:0 0 1rem;font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acid)}
+.c-intro h2{margin:0;font-size:clamp(2.6rem,4.6vw,5rem);line-height:.95;letter-spacing:-.045em;font-weight:500}
+.c-intro h2 em{font-family:var(--serif);font-weight:400;color:var(--acid);letter-spacing:-.03em}
+.c-count{display:flex;align-items:center;gap:.9rem;margin-top:1.8rem;font-size:.8rem;font-variant-numeric:tabular-nums;color:rgba(255,255,255,.6)}
+.c-count b{color:#fff;font-weight:600}
+.c-bar{position:relative;width:8rem;height:1px;background:rgba(255,255,255,.2)}
+.c-bar span{position:absolute;inset:0;background:var(--acid);transform-origin:left;transform:scaleX(0)}
+.c-intro .c-be{display:inline-flex;margin-top:2rem;padding:.8rem 1.2rem;border:1px solid rgba(255,255,255,.3);border-radius:999px;text-decoration:none;font-size:.8rem;font-weight:600;transition:background .2s,color .2s}
+.c-intro .c-be:hover{background:var(--acid);color:#111;border-color:var(--acid)}
+.c-track{position:relative;z-index:1;display:flex;gap:1.75rem;margin:0;padding:0 8vw 0 0;list-style:none;will-change:transform}
+.c-card{flex:none;width:clamp(20rem,46vw,44rem);transform-origin:50% 100%}
+.c-card figure{margin:0}
+.c-frame{aspect-ratio:4/3;overflow:hidden;border-radius:var(--r);background:#222;cursor:zoom-in}
+.c-frame img{width:100%;height:100%;object-fit:cover;will-change:transform;transform:scale(1.15)}
+.c-card figcaption{margin-top:.9rem;font-size:.75rem;color:rgba(255,255,255,.55)}
+@media(max-width:767px){.c-pin{flex-direction:column;align-items:stretch;justify-content:center}.c-intro{width:auto;padding:0 20px;align-self:auto;background:none}.c-intro h2{font-size:2.6rem}.c-track{margin-top:1.8rem;padding-left:20px;gap:1rem}.c-card{width:78vw}.c-intro .c-be{display:none}}
+@media(prefers-reduced-motion:reduce){.c-frame img{transform:none}}
+
+/* zoom */
+.c-lb{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;padding:clamp(12px,4vw,48px);background:rgba(10,10,9,.94);opacity:0;visibility:hidden;transition:.3s;cursor:zoom-out}
+.c-lb.on{opacity:1;visibility:visible}
+.c-lb img{max-width:100%;max-height:100%;width:auto;border-radius:12px;transform:scale(.94);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.c-lb.on img{transform:none}
+.c-lb button{position:absolute;top:16px;right:16px;width:48px;height:48px;border:0;border-radius:50%;background:#fff;font-size:1.2rem;cursor:pointer}
+
+/* próximo projeto */
+.c-next{position:relative;display:block;overflow:hidden;padding:clamp(80px,11vw,160px) clamp(24px,5vw,76px);text-decoration:none;background:radial-gradient(120% 140% at 50% 120%,rgba(91,61,245,.55),transparent 60%),#050506;border-top:1px solid var(--line);color:#fff}
+.c-next small{position:relative;z-index:2;display:block;margin-bottom:1rem;font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.c-next b{position:relative;z-index:2;display:block;font-size:clamp(3.2rem,9vw,9rem);line-height:.9;letter-spacing:-.05em;font-weight:500;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.c-next b i{font-family:var(--serif);font-weight:400;letter-spacing:-.03em}
+.c-next img{position:absolute;right:clamp(24px,5vw,76px);top:50%;width:min(34vw,420px);aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);transform:translateY(-50%) rotate(4deg) scale(.6);opacity:0;transition:.6s cubic-bezier(.2,.8,.2,1)}
+.c-next:hover img{opacity:1;transform:translateY(-50%) rotate(-3deg)}
+.c-next:hover b{transform:translateX(1.5rem)}
+
+@media(max-width:900px){.c-hero,.c-text{grid-template-columns:1fr}.c-text aside{position:static}.c-cover figure{aspect-ratio:4/3}}
+@media(max-width:700px){.c-hero{padding-top:120px}.c-next img{display:none}}
+@media(prefers-reduced-motion:reduce){.c-hero h1 .w span,.c-tag,.c-facts{transform:none;opacity:1;animation:none}.c-cover img{transform:none}.c-cover figure{clip-path:none}}
+
+.c-cover figure{box-shadow:0 0 80px -30px rgba(91,61,245,.7)}
+.c-prose .lead{color:#fff}

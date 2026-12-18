@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050506">
+  <title>Projeto — Francielly Leão</title>
+  <meta name="claude:search" content="Project page of a dark brand design portfolio: a large title with a serif tagline, a cover image that opens on scroll, a short running text with a pull quote and result, and a pinned sideways reel of project images.">
+  <link rel="canonical" href="https://franciellyleao.github.io/portfolio/projeto.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23050506'/%3E%3Ctext x='50' y='67' text-anchor='middle' font-family='Arial' font-size='48' font-weight='700' fill='%23e8ff61'%3EFL%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.11/dist/lenis.css">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="case.css">
+  <style>.reveal{opacity:0;filter:blur(8px);transform:translateY(24px);transition:opacity .9s,filter .9s,transform .9s cubic-bezier(.2,.7,.2,1)}.reveal.is-visible{opacity:1;filter:none;transform:none}@media(prefers-reduced-motion:reduce){.reveal{opacity:1;filter:none;transform:none}}</style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="index.html"><i>FL</i>Francielly Leão</a>
+      <nav class="nav" id="nav" aria-label="Principal"><a href="index.html#trabalhos" data-t="navWork">Trabalhos</a><a href="index.html#processo" data-t="navProcess">Processo</a><a href="index.html#servicos" data-t="navServices">Serviços</a><a href="index.html#sobre" data-t="navAbout">Sobre</a><a href="index.html#perguntas" data-t="navFaq">Perguntas</a></nav>
+      <div class="lang language-switcher" role="group" aria-label="Idioma"><button type="button" data-lang="pt" aria-pressed="true">PT</button><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button></div>
+      <a class="btn" href="index.html#contato"><span data-t="talk">Vamos conversar</span> <span aria-hidden="true">↗</span></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav"><span></span><span></span><span class="sr-only">Menu</span></button>
+    </div>
+  </header>
+  <main id="case"></main>
+  <footer>
+    <div class="wrap">
+      <a class="logo" href="index.html"><i>FL</i>Francielly Leão</a>
+      <nav><a href="https://www.behance.net/franciellyleao" target="_blank" rel="noopener">Behance ↗</a><a href="https://www.linkedin.com/in/franciellyleaodesigner" target="_blank" rel="noopener">LinkedIn ↗</a><a href="Francielly-Leao-Curriculo.pdf" target="_blank" rel="noopener">CV ↗</a><a href="mailto:francielyleao.designer@gmail.com">E-mail ↗</a></nav>
+      <small data-t="foot">© 2026 Francielly Leão · Balneário Camboriú, SC</small>
+    </div>
+  </footer>
+  <script src="lang.js"></script>
+  <script>
+  (() => {
+    const q = new URLSearchParams(location.search).get('lang');
+    let l = T[q] ? q : null;
+    if (!l) { try { const s = localStorage.getItem('portfolio-language'); if (T[s]) l = s; } catch (e) {} }
+    if (!l) { const n = (navigator.language || 'pt').toLowerCase(); l = n.startsWith('pt') ? 'pt' : n.startsWith('es') ? 'es' : 'en'; }
+    const apply = x => { document.querySelectorAll('[data-t]').forEach(e => { if (T[x][e.dataset.t]) e.innerHTML = T[x][e.dataset.t]; }); document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === x))); document.documentElement.lang = x === 'pt' ? 'pt-BR' : x; try { localStorage.setItem('portfolio-language', x); } catch (e) {} };
+    apply(l);
+    document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => apply(b.dataset.lang)));
+    const m = document.querySelector('.menu'), nav = document.getElementById('nav');
+    m.addEventListener('click', () => { const o = nav.classList.toggle('open'); m.setAttribute('aria-expanded', String(o)); });
+  })();
+  </script>
+  <script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
+  <script src="projects.js"></script>
+  <script src="case.js"></script>
+</body>
+</html>
