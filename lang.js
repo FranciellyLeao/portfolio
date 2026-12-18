@@ -1,7 +1,7 @@
 /* Textos da home em pt, en e es. A página de projeto usa projects.js. */
 const T = {
   pt: {
-    eduT: 'Formação', edu1: 'Bacharelado em Design Gráfico', edu2: 'Pós em Branding e Marketing', edu3: 'Inglês', crsT: 'Cursos', c1: 'Repensando Operações de Design', c2: 'Design de Marcas', c3: 'Design de Embalagens',
+    eduT: 'Formação', edu1: 'Bacharelado em Design Gráfico', edu2: 'MBA Executivo em Marketing e Branding', edu3: 'Inglês', crsT: 'Cursos', c1: 'Repensando Operações de Design', c2: 'Design de Marcas', c3: 'Design de Embalagens',
     title: 'Francielly Leão — Brand Designer & Design Ops',
     bar: 'Case novo: o gestor de demandas que eu criei para a BioSyn', navWork: 'Trabalhos', navProcess: 'Processo', navServices: 'Serviços', navAbout: 'Sobre', navFaq: 'Perguntas', talk: 'Vamos conversar',
     chip: 'Brand Designer · Direção de arte · Design Ops',
@@ -35,7 +35,7 @@ const T = {
     foot: '© 2026 Francielly Leão · Balneário Camboriú, SC'
   },
   en: {
-    eduT: 'Education', edu1: 'Bachelor’s in Graphic Design', edu2: 'Postgraduate in Branding and Marketing', edu3: 'English', crsT: 'Courses', c1: 'Rethinking Design Operations', c2: 'Brand Design', c3: 'Packaging Design',
+    eduT: 'Education', edu1: 'Bachelor’s in Graphic Design', edu2: 'Executive MBA in Marketing and Branding', edu3: 'English', crsT: 'Courses', c1: 'Rethinking Design Operations', c2: 'Brand Design', c3: 'Packaging Design',
     title: 'Francielly Leão — Brand Designer & Design Ops',
     bar: 'New case: the demand manager I built for BioSyn', navWork: 'Work', navProcess: 'Process', navServices: 'Services', navAbout: 'About', navFaq: 'FAQ', talk: 'Let’s talk',
     chip: 'Brand Designer · Art Direction · Design Ops',
@@ -69,7 +69,7 @@ const T = {
     foot: '© 2026 Francielly Leão · Balneário Camboriú, Brazil'
   },
   es: {
-    eduT: 'Formación', edu1: 'Grado en Diseño Gráfico', edu2: 'Posgrado en Branding y Marketing', edu3: 'Inglés', crsT: 'Cursos', c1: 'Repensando Operaciones de Diseño', c2: 'Diseño de Marcas', c3: 'Diseño de Packaging',
+    eduT: 'Formación', edu1: 'Grado en Diseño Gráfico', edu2: 'MBA Ejecutivo en Marketing y Branding', edu3: 'Inglés', crsT: 'Cursos', c1: 'Repensando Operaciones de Diseño', c2: 'Diseño de Marcas', c3: 'Diseño de Packaging',
     title: 'Francielly Leão — Brand Designer & Design Ops',
     bar: 'Caso nuevo: el gestor de demandas que creé para BioSyn', navWork: 'Proyectos', navProcess: 'Proceso', navServices: 'Servicios', navAbout: 'Sobre mí', navFaq: 'Preguntas', talk: 'Hablemos',
     chip: 'Brand Designer · Dirección de arte · Design Ops',
