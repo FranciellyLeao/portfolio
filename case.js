@@ -4,8 +4,8 @@
   const project = PROJECTS[index];
   const next = PROJECTS[(index + 1) % PROJECTS.length];
   const ui = {
-    pt: { back: 'Todos os projetos', about: 'Sobre o projeto', images: 'O projeto em', imagesEm: 'imagens.', img: 'imagem', result: 'Resultado', behance: 'Ver no Behance', next: 'Próximo projeto', close: 'Fechar' },
-    en: { back: 'All projects', about: 'About the project', images: 'The project in', imagesEm: 'images.', img: 'image', result: 'Result', behance: 'View on Behance', next: 'Next project', close: 'Close' }
+    pt: { back: 'Todos os projetos', about: 'Sobre o projeto', images: 'O projeto em', imagesEm: 'imagens.', img: 'imagem', result: 'Resultado', behance: 'Ver no Behance', site: 'Ver o site', next: 'Próximo projeto', close: 'Fechar' },
+    en: { back: 'All projects', about: 'About the project', images: 'The project in', imagesEm: 'images.', img: 'image', result: 'Result', behance: 'View on Behance', site: 'Visit the site', next: 'Next project', close: 'Close' }
   };
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const root = document.getElementById('case');
@@ -40,7 +40,7 @@
       </section>
       <section class="c-gal" style="height:${Math.round(100 + N * 85)}svh" aria-label="${t.images} ${t.imagesEm}">
         <div class="c-pin">
-          <div class="c-intro"><p>${esc(c.kind)}</p><h2>${t.images} <em>${t.imagesEm}</em></h2><div class="c-count" aria-hidden="true"><b class="c-now">01</b> / ${pad(N)} <span class="c-bar"><span></span></span></div>${project.behance ? `<a class="c-be" href="${project.behance}" target="_blank" rel="noopener">${t.behance} ↗</a>` : ''}</div>
+          <div class="c-intro"><p>${esc(c.kind)}</p><h2>${t.images} <em>${t.imagesEm}</em></h2><div class="c-count" aria-hidden="true"><b class="c-now">01</b> / ${pad(N)} <span class="c-bar"><span></span></span></div>${project.behance ? `<a class="c-be" href="${project.behance}" target="_blank" rel="noopener">${t.behance} ↗</a>` : project.site ? `<a class="c-be" href="${project.site}" target="_blank" rel="noopener">${t.site} ↗</a>` : ''}</div>
           <ol class="c-track">${cards}</ol>
         </div>
       </section>

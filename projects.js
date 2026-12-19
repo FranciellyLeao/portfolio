@@ -1,7 +1,7 @@
 /* Projetos do portfólio. Cada texto tem versão pt e en; es usa a versão en. */
 const PROJECTS = [
   {
-    id: 'biosyn', cover: 'ops1', gallery: ['ops1', 'ops2'],
+    id: 'biosyn', cover: 'ges1', gallery: ['ges1', 'ges2', 'ges3', 'ges4'],
     pt: {
       kind: 'Design Ops', year: '2025–2026', title: 'Gestor de demandas BioSyn', tagline: 'O design organizado virou a ferramenta do marketing inteiro.',
       facts: [['Empresa', 'BioSyn Saúde Animal'], ['Meu papel', 'Design e construção'], ['Ano', '2025–2026']],
@@ -28,7 +28,7 @@ const PROJECTS = [
     }
   },
   {
-    id: 'floripa', cover: 'flo1', gallery: ['flo1', 'flo2', 'flo4', 'flo3'], behance: 'https://www.behance.net/gallery/224977839/Branding-Floripa',
+    id: 'floripa', cover: 'flo1', gallery: ['flo5', 'flo1', 'flo3', 'flo2'], behance: 'https://www.behance.net/gallery/224977839/Branding-Floripa',
     pt: {
       kind: 'Marca turística', year: '2025', title: 'Floripa', tagline: 'Energia que conecta.',
       facts: [['Cliente', 'Prefeitura de Florianópolis'], ['Meu papel', 'Conceito, lettering e sistema'], ['Onde', 'Tempo Brasil']],
@@ -103,32 +103,32 @@ const PROJECTS = [
     }
   },
   {
-    id: 'gabbia', cover: 'gab1', gallery: ['gab3', 'gab2', 'gab4'], behance: 'https://www.behance.net/gallery/259814555/Gabbia-Biotecnologia-Institutional-Materials',
+    id: 'karmo', cover: 'kar1', gallery: ['kar1', 'kar2', 'kar3'], site: 'https://franciellyleao.github.io/karmo/',
     pt: {
-      kind: 'Institucional e site', year: '', title: 'Gabbia Biotecnologia', tagline: 'Cinco linhas, uma empresa.',
-      facts: [['Cliente', 'Gabbia Biotecnologia'], ['Meu papel', 'Direção de criação'], ['Onde', 'Sūrya Estúdio']],
-      lead: 'A Gabbia tem cinco linhas de produto, cada uma falando com um público diferente. O site precisava apresentar todas sem virar cinco sites colados.',
+      kind: 'Produto digital', year: '', title: 'Karmo', tagline: 'O timer que você não precisa ligar.',
+      facts: [['Tipo', 'App para Windows'], ['Meu papel', 'Ideia, design e produto'], ['Para quem', 'Designers']],
+      lead: 'Designer esquece de ligar o timer, e no fim do mês não sabe quanto tempo cada cliente levou. O Karmo resolve isso sozinho: abriu o PSD do cliente, ele já está contando.',
       body: [
-        'Criei uma estrutura única de página que muda de cor e de conteúdo por linha, mas mantém a mesma lógica de navegação. Páginas de linha, produto, blog e institucional seguem o mesmo sistema.',
-        'Junto com o site veio a nova comunicação institucional, para a empresa se apresentar com a mesma clareza fora da tela.'
+        'Ele lê o nome do arquivo aberto, como Carrossel_verao_v3.psd, e soma o tempo no cliente certo. Funciona com Photoshop, Illustrator, InDesign, Figma, Canva e outros. Quando o nome não basta, olha a pasta e as palavras-chave do projeto.',
+        'Além do tempo, ele controla as rodadas de ajuste, mostra quanto do dia foi criação e quanto foi responder mensagem, gera o relatório em PDF para cobrar e tem uma ilha no topo da tela com o que está rodando. Os dados ficam no computador de quem usa, sem conta e sem servidor.'
       ],
-      quote: 'Uma linha nova entra no mesmo molde.',
-      result: 'Um site que cresce com a empresa.'
+      quote: 'Abriu o arquivo, o tempo já está contando.',
+      result: 'Um app grátis para Windows, com site próprio, feito do jeito que designer trabalha.'
     },
     en: {
-      kind: 'Institutional and website', year: '', title: 'Gabbia Biotecnologia', tagline: 'Five lines, one company.',
-      facts: [['Client', 'Gabbia Biotecnologia'], ['My role', 'Creative direction'], ['Where', 'Sūrya Estúdio']],
-      lead: 'Gabbia has five product lines, each speaking to a different audience. The website had to present all of them without becoming five sites glued together.',
+      kind: 'Digital product', year: '', title: 'Karmo', tagline: 'The timer you don’t have to turn on.',
+      facts: [['Type', 'Windows app'], ['My role', 'Idea, design and product'], ['For', 'Designers']],
+      lead: 'Designers forget to start the timer, and at the end of the month they don’t know how long each client took. Karmo solves it on its own: open the client’s PSD and it is already counting.',
       body: [
-        'I created a single page structure that changes color and content by line while keeping the same navigation logic. Line pages, product pages, blog and institutional pages all follow one system.',
-        'Alongside the website came new institutional materials, so the company could present itself with the same clarity off screen.'
+        'It reads the name of the open file, like Carrossel_verao_v3.psd, and adds the time to the right client. It works with Photoshop, Illustrator, InDesign, Figma, Canva and more. When the name isn’t enough, it looks at the folder and the project keywords.',
+        'Beyond time, it tracks revision rounds, shows how much of the day was creating versus replying, builds a PDF report for billing and has an island at the top of the screen with what’s running. Data stays on the user’s computer, with no account and no server.'
       ],
-      quote: 'A new line fits the same mold.',
-      result: 'A website that grows with the company.'
+      quote: 'Open the file, and the time is already running.',
+      result: 'A free Windows app with its own website, built around the way designers work.'
     }
   },
   {
-    id: 'lypedepyl', cover: 'lyp1', gallery: ['lyp1', 'lyp2', 'lyp3'], behance: 'https://www.behance.net/gallery/166789639/LypeDepyl-Comunicacao-e-Pontos-de-Contato',
+    id: 'lypedepyl', cover: 'lyp1', gallery: ['lyp2', 'lyp1', 'lyp6', 'lyp3', 'lyp4', 'lyp5'], behance: 'https://www.behance.net/gallery/166789639/LypeDepyl-Comunicacao-e-Pontos-de-Contato',
     pt: {
       kind: 'Aplicação de marca', year: '2023–2024', title: 'LypeDepyl', tagline: 'A mesma marca em cada unidade.',
       facts: [['Empresa', 'Ley Franchising'], ['Meu papel', 'Aplicação da marca'], ['Ano', '2023–2024']],

@@ -71,7 +71,7 @@
     $('#faq').innerHTML = [1, 2, 3, 4, 5, 6].map(n => `<details><summary>${t['q' + n]}<i aria-hidden="true">+</i></summary><p>${t['a' + n]}</p></details>`).join('');
     const s2 = $('.stats [data-n="10.7"]'); if (s2) s2.dataset.s = lang === 'pt' ? ' mil' : lang === 'es' ? ' mil' : 'k';
     if (!$('#cols').children.length) {
-      const pool = ['flo1', 'abs1', 'ema1', 'gab3', 'lyp2', 'emb1', 'car6', 'ops1', 'flo2', 'abs3', 'mat1', 'ley1', 'gab2', 'ema2', 'emb2', 'car4', 'flo4', 'lyp1', 'abs2', 'mat2', 'gab4', 'ema3', 'car5', 'emb3', 'flo3', 'abs4', 'lyp3', 'mat3', 'ley2', 'gab1'];
+      const pool = ['flo1', 'abs1', 'ema1', 'kar1', 'lyp1', 'emb1', 'car6', 'ges1', 'flo5', 'abs3', 'mat1', 'ley1', 'lyp3', 'ema2', 'emb2', 'car4', 'kar2', 'lyp6', 'abs2', 'mat2', 'ges4', 'ema3', 'car5', 'emb3', 'flo3', 'abs4', 'lyp4', 'mat3', 'ley2', 'ges2'];
       $('#cols').innerHTML = [0, 1, 2, 3, 4].map(c => `<div class="col" data-sp="${[0.35, -0.2, 0.5, -0.1, 0.3][c]}">${pool.filter((_, i) => i % 5 === c).concat(pool.filter((_, i) => i % 5 === (c + 2) % 5).slice(0, 2)).map(k => `<img src="img/${k}.jpg" alt="" loading="lazy">`).join('')}</div>`).join('');
       $('#icons').innerHTML = PROJECTS.map(p => `<a href="projeto.html?p=${p.id}" aria-label="${esc(p.pt.title)}"><img src="img/${p.cover}.jpg" alt=""></a>`).join('');
     }
