@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Roadmap da plataforma</title>
-<meta name="claude:search" content="Roadmap interativo de uma plataforma de gestão de demandas para agência, em quatro blocos: plataforma, automações, IA e entrega, em cerca de 14 semanas. Escolhe-se a data de início e as datas se recalculam; cada etapa mostra a entrega e o que a agência faz. Parece um cronograma de Gantt em barras horizontais.">
+<meta name="claude:search" content="Roadmap interativo de uma plataforma de gestão de demandas para agência, em cinco blocos: plataforma, integração, automações, IA e entrega, em cerca de 16 semanas. Escolhe-se a data de início e as datas se recalculam; cada etapa mostra a entrega e o que a agência faz. Parece um cronograma de Gantt em barras horizontais.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
@@ -52,7 +52,7 @@ input:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-
 <body>
 <main class="band">
 <div class="top">
-<h1>Roadmap da plataforma <em>o básico bem feito, em 14 semanas.</em></h1>
+<h1>Roadmap da plataforma <em>o básico bem feito, em 16 semanas.</em></h1>
 <label for="ini">Início<input type="date" id="ini" value="2027-01-11"></label>
 </div>
 <div class="sum" id="sum"></div>
@@ -61,7 +61,7 @@ input:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-
 <div class="gantt" id="gantt"></div>
 <div class="key"><span class="pill dev">Construção</span><span class="pill test">Vocês testam</span><span class="pill ok">Vocês aprovam</span><span>Clique numa linha para ver a entrega.</span></div>
 <div class="det" id="det" aria-live="polite"></div>
-<p class="note">Prazos estimados para uma pessoa construindo, 4 horas por dia útil, com testes de vocês em cada etapa. As partes vêm uma depois da outra: a plataforma primeiro, porque as automações e a IA usam a base dela. O WhatsApp automático depende da aprovação dos modelos de mensagem pela Meta.</p>
+<p class="note">Prazos estimados para uma pessoa construindo, 4 horas por dia útil, com testes de vocês em cada etapa. As partes vêm uma depois da outra: a plataforma primeiro, porque a integração, as automações e a IA usam a base dela. O WhatsApp automático depende da aprovação dos modelos de mensagem pela Meta.</p>
 </main>
 <script>
 {
@@ -73,6 +73,8 @@ const P=[
 {n:"Demandas e visões",w:2,t:"dev",e:"Demandas, comentários, histórico, formulário de pedido, demandas que se repetem, kanban, tabela e calendário editorial.",v:"Testam com demandas reais de um cliente."},
 {n:"Painel do cliente",w:2,t:"test",e:"O cliente acompanha o andamento, pede demandas e aprova: técnico e marketing.",v:"Um cliente piloto testa de verdade."},
 {n:"Arquivos, relatórios e contratos",w:1,t:"test",e:"Arquivos e vídeos no Drive, relatórios de demandas e a página da gestão com os contratos de cada cliente.",v:"Conferem com os contratos de hoje."}]},
+{id:"pi",n:"Integração",s:"Ligação com o mLabs e o Reportei",f:[
+{n:"Ligação com o mLabs e o Reportei",w:2,t:"test",e:"Agendar posts e puxar os números do mLabs e do Reportei pela plataforma. O mLabs e o Reportei continuam sendo usados.",v:"Testam agendando posts reais e conferindo os números."}]},
 {id:"p2",n:"Automações",s:"WhatsApp e e-mail trabalhando sozinhos",f:[
 {n:"Etapas e avisos automáticos",w:1,t:"test",e:"Mudar de etapa sozinho, avisar o próximo responsável e lembrar do prazo.",v:"O time recebe e testa."},
 {n:"WhatsApp e e-mail para o cliente",w:1,t:"test",e:"\"Mandar pro cliente\" aprovar pelo WhatsApp ou pelo e-mail, e criar demanda direto do e-mail.",v:"Criam o número oficial do WhatsApp e testam com um cliente piloto."}]},
