@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Roadmap da plataforma</title>
-<meta name="claude:search" content="Roadmap interativo de uma plataforma de gestão de demandas para agência, em cinco blocos: plataforma, integração, automações, IA e entrega, em cerca de 19 semanas. Escolhe-se a data de início e as datas se recalculam; cada etapa mostra a entrega e o que a agência faz. Parece um cronograma de Gantt em barras horizontais.">
+<meta name="claude:search" content="Roadmap interativo de uma plataforma de gestão de demandas para agência, em seis blocos, como um restaurante: cozinha, salão da agência, salão do cliente, despensa, fornecedores e entrega, em cerca de 19 semanas. Escolhe-se a data de início e as datas se recalculam; cada etapa mostra a entrega e o que a agência faz. Parece um cronograma de Gantt em barras horizontais.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
@@ -61,29 +61,30 @@ input:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-
 <div class="gantt" id="gantt"></div>
 <div class="key"><span class="pill dev">Construção</span><span class="pill test">Vocês testam</span><span class="pill ok">Vocês aprovam</span><span>Clique numa linha para ver a entrega.</span></div>
 <div class="det" id="det" aria-live="polite"></div>
-<p class="note">Prazos estimados para uma pessoa construindo, 4 horas por dia útil, com testes de vocês em cada etapa. As partes vêm uma depois da outra: a plataforma primeiro, porque a integração, as automações e a IA usam a base dela. O WhatsApp automático depende da aprovação dos modelos de mensagem pela Meta.</p>
+<p class="note">Prazos estimados para uma pessoa construindo, 4 horas por dia útil, com testes de vocês em cada etapa. Funciona como um restaurante: a cozinha (servidor) vem primeiro, depois os salões (telas), a despensa (banco de dados) e os fornecedores (ferramentas de fora). O WhatsApp automático depende da aprovação dos modelos de mensagem pela Meta.</p>
 </main>
 <script>
 {
 const P=[
-{id:"p1",n:"Plataforma",s:"No lugar do Monday e do Trello",f:[
-{n:"Escopo fechado",w:1,t:"ok",e:"Escopo fechado a partir dos formulários respondidos, com o mapa dos fluxos de 1 ou 2 clientes piloto.",v:"Aprovam o escopo."},
-{n:"Base e protótipo",w:2,t:"test",e:"Servidor, banco de dados e login no nome da agência, e as telas principais clicáveis.",v:"Navegam no protótipo e comentam."},
-{n:"Clientes e etapas",w:2,t:"dev",e:"Clientes com \"Sobre o cliente\", responsável padrão, assistente e etapas personalizadas por cliente.",v:"Montam um cliente real."},
-{n:"Demandas e visões",w:2,t:"dev",e:"Demandas, comentários, histórico, formulário de pedido, demandas que se repetem, kanban, tabela e calendário editorial.",v:"Testam com demandas reais de um cliente."},
-{n:"Subitens, campos e cronograma",w:3,t:"dev",e:"Subitens e campos próprios na demanda, cronograma e demandas que só começam quando outra termina.",v:"Testam com um projeto real que tem várias etapas."},
-{n:"Painel do cliente",w:2,t:"test",e:"O cliente acompanha o andamento, pede demandas e aprova: técnico e marketing.",v:"Um cliente piloto testa de verdade."},
-{n:"Arquivos e versões",w:1,t:"test",e:"Arquivos e vídeos na pasta de cada cliente no Drive, com versões (v1, v2, final).",v:"Sobem arquivos reais e conferem as versões."},
-{n:"Relatórios, contratos e gargalos",w:1,t:"test",e:"Relatórios de demandas, a página da gestão com os contratos de cada cliente e o painel de onde a operação está travando.",v:"Conferem com os contratos de hoje."}]},
-{id:"pi",n:"Integração",s:"Relatórios do Reportei e atalho para o mLabs",f:[
-{n:"Relatórios do Reportei e botão do mLabs",w:1,t:"test",e:"Os relatórios do Reportei aparecem dentro da plataforma, e um botão leva direto para o mLabs. O mLabs e o Reportei continuam sendo usados.",v:"Conferem os relatórios com os do Reportei."}]},
-{id:"p2",n:"Automações",s:"WhatsApp e e-mail trabalhando sozinhos",f:[
-{n:"Etapas e avisos automáticos",w:1,t:"test",e:"Mudar de etapa sozinho, avisar o próximo responsável e lembrar do prazo.",v:"O time recebe e testa."},
-{n:"WhatsApp e e-mail para o cliente",w:1,t:"test",e:"\"Mandar pro cliente\" aprovar pelo WhatsApp ou pelo e-mail, e criar demanda direto do e-mail.",v:"Criam o número oficial do WhatsApp e testam com um cliente piloto."}]},
-{id:"p3",n:"IA",s:"Ajuda nos textos do dia a dia",f:[
-{n:"IA no briefing e nos relatórios",w:1,t:"test",e:"Resumo do briefing e texto dos relatórios, sempre com revisão de alguém do time.",v:"Testam e dizem o que ajuda."}]},
-{id:"p4",n:"Entrega",s:"Tudo funcionando no dia a dia",f:[
-{n:"Migração, treino e virada",w:1,t:"ok",e:"O que está em andamento trazido do Monday e do Trello (o histórico antigo fica no Drive da agência), celular conferido e time treinado.",v:"Aprovam a virada e cancelam o Monday e o Trello quando quiserem."}]}
+{id:"coz",n:"Cozinha",s:"O servidor, que aplica as regras",f:[
+{n:"Escopo fechado",w:1,t:"ok",e:"Escopo fechado a partir dos formulários respondidos, com o que cada parte precisa fazer para ser aprovada.",v:"Aprovam o escopo."},
+{n:"Servidor, login e regras",w:2,t:"test",e:"Servidor no nome da agência, login, quem vê o quê e as regras automáticas: muda de etapa, avisa o próximo e lembra do prazo.",v:"Entram, navegam e comentam."}]},
+{id:"sag",n:"Salão da agência",s:"As telas que o time usa no dia a dia",f:[
+{n:"Tela de clientes",w:2,t:"dev",e:"Clientes com \"Sobre o cliente\", responsáveis e etapas de cada um.",v:"Montam um cliente real."},
+{n:"Demandas e subitens",w:2,t:"dev",e:"Demandas com responsável, prazo, prioridade, etiquetas, checklist, comentários, subitens e campos próprios.",v:"Testam com demandas reais de um cliente."},
+{n:"Kanban, calendário e cronograma",w:2,t:"test",e:"Kanban, tabela, calendário editorial e cronograma com demandas que dependem uma da outra.",v:"Organizam a semana de um cliente pela plataforma."},
+{n:"Contratos, relatórios e gargalos",w:2,t:"test",e:"Página da gestão com os contratos de cada cliente, relatórios e painel de gargalos.",v:"Conferem com os contratos de hoje."}]},
+{id:"scl",n:"Salão do cliente",s:"A tela que o cliente vê",f:[
+{n:"Painel do cliente",w:2,t:"test",e:"O cliente acompanha o andamento, pede demandas, vê o calendário, envia arquivos e aprova.",v:"Um cliente piloto testa de verdade."}]},
+{id:"des",n:"Despensa",s:"O banco de dados, que guarda tudo",f:[
+{n:"Arquivos e versões",w:1,t:"test",e:"Arquivos e vídeos de cada cliente, com versões.",v:"Sobem arquivos reais e conferem as versões."},
+{n:"Trazer do Monday e do Trello",w:1,t:"ok",e:"O que está em andamento trazido para a plataforma. O histórico antigo fica no Drive da agência.",v:"Conferem se está tudo lá."}]},
+{id:"for",n:"Fornecedores",s:"As ferramentas de fora ligadas à plataforma",f:[
+{n:"Reportei e mLabs",w:1,t:"test",e:"Relatórios do Reportei dentro da plataforma e botão que leva para o mLabs.",v:"Conferem os relatórios com os do Reportei."},
+{n:"WhatsApp e e-mail",w:1,t:"test",e:"Avisos e aprovação do cliente pelo WhatsApp e pelo e-mail, e pedido por e-mail.",v:"Criam o número oficial do WhatsApp e testam com um cliente piloto."},
+{n:"IA",w:1,t:"test",e:"Resumo do briefing e texto dos relatórios, sempre com revisão de alguém do time.",v:"Testam e dizem o que ajuda."}]},
+{id:"ent",n:"Entrega",s:"Tudo funcionando no dia a dia",f:[
+{n:"Treino e virada",w:1,t:"ok",e:"Celular conferido, time treinado e a plataforma valendo.",v:"Aprovam a virada e cancelam o Monday e o Trello quando quiserem."}]}
 ];
 const $=i=>document.getElementById(i);
 const ini=$("ini");
