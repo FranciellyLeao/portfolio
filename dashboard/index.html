@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roadmap da plataforma</title>
+<meta name="claude:search" content="Roadmap interativo de uma plataforma de gestão de demandas para agência, em quatro blocos: plataforma, automações, IA e entrega, em cerca de 14 semanas. Escolhe-se a data de início e as datas se recalculam; cada etapa mostra a entrega e o que a agência faz. Parece um cronograma de Gantt em barras horizontais.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F2EFE8,#171714);--bg2:light-dark(#E7E2D7,#22211d);--ink:light-dark(#171714,#F2EFE8);--soft:light-dark(#55524A,#B9B4A8);--line:light-dark(#CFC9BC,#3A3935);--coral:light-dark(#C93D26,#FF674D);--fill:light-dark(#171714,#F2EFE8);--acid:#E8FF61}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px);max-width:1280px;margin:0 auto}
+h1{font-size:clamp(30px,4vw,48px);line-height:1.05;margin:0;font-weight:600;letter-spacing:-.02em}
+h1 em{font-family:"Instrument Serif",serif;font-weight:400;color:var(--coral);display:block}
+.top{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-end;justify-content:space-between}
+label{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--soft)}
+input{font:16px "DM Sans",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+input:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.sum{display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:20px;font-size:15px;color:var(--soft)}
+.sum b{color:var(--ink);font-size:22px;font-weight:600;display:block}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 8px}
+.tabs button{font:600 15px "DM Sans",sans-serif;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--fill);color:var(--bg);border-color:var(--fill)}
+.gantt{border-top:2px solid var(--ink);margin-top:12px}
+.row{display:grid;grid-template-columns:minmax(150px,30%) minmax(0,1fr);gap:16px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;width:100%;text-align:left;font:inherit;color:inherit}
+.row:hover .nm,.row[aria-current=true] .nm{color:var(--coral)}
+.nm{font-weight:600;font-size:15px;line-height:1.3}
+.nm small{display:block;font-weight:400;color:var(--soft);font-size:13px}
+.track{position:relative;height:30px}
+.bar{position:absolute;top:3px;height:24px;border-radius:6px;background:var(--fill);display:flex;align-items:center;padding:0 8px;font-size:13px;color:var(--bg);white-space:nowrap;overflow:hidden}
+.bar.test{background:var(--coral);color:#fff}
+.bar.ok{background:var(--acid);color:#171714}
+.weeks{display:grid;grid-template-columns:minmax(150px,30%) minmax(0,1fr);gap:16px;font-size:13px;color:var(--soft);padding:8px 0}
+.scale{position:relative;height:18px}
+.scale span{position:absolute;top:0;white-space:nowrap}
+.det{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px 32px;margin-top:20px;padding:20px;border-radius:16px;background:var(--bg2)}
+.det h3{margin:0 0 4px;font-size:22px;line-height:1.15}
+.det p{margin:0;font-size:15px}
+.det .k{font-size:13px;color:var(--soft);display:block;margin-bottom:2px}
+.pill{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;margin:2px 6px 2px 0}
+.pill.test{background:var(--coral);color:#fff}.pill.ok{background:var(--acid);color:#171714}.pill.dev{background:var(--fill);color:var(--bg)}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:14px;color:var(--soft);align-items:center}
+.note{font-size:14px;color:var(--soft);margin-top:16px;max-width:900px}
+@media(max-width:600px){.row,.weeks{grid-template-columns:1fr;gap:6px}.weeks>div:first-child{display:none}}
+@media(prefers-reduced-motion:no-preference){.bar{transition:left .3s,width .3s}}
+</style>
+</head>
+<body>
+<main class="band">
+<div class="top">
+<h1>Roadmap da plataforma <em>o básico bem feito, em 14 semanas.</em></h1>
+<label for="ini">Início<input type="date" id="ini" value="2027-01-11"></label>
+</div>
+<div class="sum" id="sum"></div>
+<div class="tabs" id="tabs" role="group" aria-label="Escolher a visão"></div>
+<div class="weeks"><div></div><div class="scale" id="scale"></div></div>
+<div class="gantt" id="gantt"></div>
+<div class="key"><span class="pill dev">Construção</span><span class="pill test">Vocês testam</span><span class="pill ok">Vocês aprovam</span><span>Clique numa linha para ver a entrega.</span></div>
+<div class="det" id="det" aria-live="polite"></div>
+<p class="note">Prazos estimados para uma pessoa construindo, 4 horas por dia útil, com testes de vocês em cada etapa. As partes vêm uma depois da outra: a plataforma primeiro, porque as automações e a IA usam a base dela. O WhatsApp automático depende da aprovação dos modelos de mensagem pela Meta.</p>
+</main>
+<script>
+{
+const P=[
+{id:"p1",n:"Plataforma",s:"No lugar do Monday e do Trello",f:[
+{n:"Escopo fechado",w:1,t:"ok",e:"Escopo fechado a partir dos formulários respondidos, com o mapa dos fluxos de 1 ou 2 clientes piloto.",v:"Aprovam o escopo."},
+{n:"Base e protótipo",w:2,t:"test",e:"Servidor, banco de dados e login no nome da agência, e as telas principais clicáveis.",v:"Navegam no protótipo e comentam."},
+{n:"Clientes e etapas",w:2,t:"dev",e:"Clientes com \"Sobre o cliente\", responsável padrão, assistente e etapas personalizadas por cliente.",v:"Montam um cliente real."},
+{n:"Demandas e visões",w:2,t:"dev",e:"Demandas, comentários, histórico, formulário de pedido, demandas que se repetem, kanban, tabela e calendário editorial.",v:"Testam com demandas reais de um cliente."},
+{n:"Painel do cliente",w:2,t:"test",e:"O cliente acompanha o andamento, pede demandas e aprova: técnico e marketing.",v:"Um cliente piloto testa de verdade."},
+{n:"Arquivos, relatórios e contratos",w:1,t:"test",e:"Arquivos e vídeos no Drive, relatórios de demandas e a página da gestão com os contratos de cada cliente.",v:"Conferem com os contratos de hoje."}]},
+{id:"p2",n:"Automações",s:"WhatsApp e e-mail trabalhando sozinhos",f:[
+{n:"Etapas e avisos automáticos",w:1,t:"test",e:"Mudar de etapa sozinho, avisar o próximo responsável e lembrar do prazo.",v:"O time recebe e testa."},
+{n:"WhatsApp e e-mail para o cliente",w:1,t:"test",e:"\"Mandar pro cliente\" aprovar pelo WhatsApp ou pelo e-mail, e criar demanda direto do e-mail.",v:"Criam o número oficial do WhatsApp e testam com um cliente piloto."}]},
+{id:"p3",n:"IA",s:"Ajuda nos textos do dia a dia",f:[
+{n:"IA no briefing e nos relatórios",w:1,t:"test",e:"Resumo do briefing e texto dos relatórios, sempre com revisão de alguém do time.",v:"Testam e dizem o que ajuda."}]},
+{id:"p4",n:"Entrega",s:"Tudo funcionando no dia a dia",f:[
+{n:"Migração, treino e virada",w:1,t:"ok",e:"O que está em andamento trazido do Monday e do Trello, celular conferido e time treinado.",v:"Aprovam a virada e cancelam o Monday e o Trello quando quiserem."}]}
+];
+const $=i=>document.getElementById(i);
+const ini=$("ini");
+const st={sel:"all",ph:null};
+const M=["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+const wk=p=>p.f.reduce((a,b)=>a+b.w,0);
+const day0=()=>{const[y,m,d]=(ini.value||"2027-01-11").split("-").map(Number);return new Date(y,m-1,d)};
+const add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const fmt=d=>d.getDate()+" "+M[d.getMonth()]+(d.getFullYear()!==day0().getFullYear()?" "+d.getFullYear():"");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function plan(){let w=0;return P.map(p=>{const o={p,a:w,f:[]};let x=w;p.f.forEach(f=>{o.f.push({...f,a:x});x+=f.w});w=x;o.b=x;return o})}
+const wl=n=>n+(n>1?" semanas":" semana");
+function draw(){
+const pl=plan(),tot=pl[pl.length-1].b,d0=day0();
+const end=add(d0,tot*7-3);
+$("sum").innerHTML=`<div><b>${tot} semanas</b>cerca de ${(Math.round(tot/4.3*2)/2).toLocaleString("pt-BR")} meses</div><div><b>${fmt(d0)} → ${fmt(end)}</b>do início à virada</div><div><b>${pl.reduce((a,o)=>a+o.f.filter(f=>f.t!=="dev").length,0)} momentos</b>em que vocês testam ou aprovam</div>`;
+$("tabs").innerHTML=[`<button type="button" data-v="all" aria-pressed="${st.sel==="all"}">Visão geral</button>`,...pl.map(o=>`<button type="button" data-v="${o.p.id}" aria-pressed="${st.sel===o.p.id}">${esc(o.p.n)}</button>`)].join("");
+let rows,span,base;
+if(st.sel==="all"){span=tot;base=0;rows=pl.map(o=>({k:o.p.id,n:o.p.n,s:`${o.p.s} · ${wl(wk(o.p))}`,bars:o.f.map(f=>({a:f.a,w:f.w,t:f.t,l:""}))}))}
+else{const o=pl.find(x=>x.p.id===st.sel);span=o.b-o.a;base=o.a;rows=o.f.map((f,i)=>({k:o.p.id+":"+i,n:f.n,s:`${fmt(add(d0,f.a*7))} → ${fmt(add(d0,(f.a+f.w)*7-3))}`,bars:[{a:f.a,w:f.w,t:f.t,l:f.w+" sem"}]}))}
+const pct=v=>((v-base)/span*100);
+const step=span>12?3:span>4?2:1;let sc="";
+for(let w=base;w<base+span;w+=step)sc+=`<span style="left:${pct(w)}%">${fmt(add(d0,w*7))}</span>`;
+$("scale").innerHTML=sc;
+$("gantt").innerHTML=rows.map(r=>`<button type="button" class="row" data-k="${r.k}" aria-current="${st.ph===r.k}"><span class="nm">${esc(r.n)}<small>${esc(r.s)}</small></span><span class="track">${r.bars.map(b=>`<span class="bar ${b.t}" style="left:${pct(b.a)}%;width:calc(${b.w/span*100}% - 2px)">${esc(b.l)}</span>`).join("")}</span></button>`).join("");
+detail(pl,d0);
+}
+function detail(pl,d0){
+const el=$("det");let k=st.ph;
+if(!k||(st.sel==="all"&&k.includes(":"))||(st.sel!=="all"&&!k.startsWith(st.sel+":")))k=st.sel==="all"?pl[0].p.id:st.sel+":0";
+if(!k.includes(":")){const o=pl.find(x=>x.p.id===k);el.innerHTML=`<div><span class="k">${esc(o.p.s)}</span><h3>${esc(o.p.n)}</h3><p>${fmt(add(d0,o.a*7))} → ${fmt(add(d0,o.b*7-3))} · ${wl(wk(o.p))}</p></div><div><span class="k">Entregas</span><p>${o.f.map(f=>esc(f.n)).join(" · ")}</p></div><div><span class="k">Vocês participam em</span><p>${o.f.filter(f=>f.t!=="dev").length} de ${o.f.length} etapas</p></div>`;return}
+const[pid,i]=k.split(":"),o=pl.find(x=>x.p.id===pid),f=o.f[+i];
+const tag={dev:'<span class="pill dev">Construção</span>',test:'<span class="pill test">Vocês testam</span>',ok:'<span class="pill ok">Vocês aprovam</span>'}[f.t];
+el.innerHTML=`<div><span class="k">${esc(o.p.n)} · etapa ${+i+1} de ${o.f.length}</span><h3>${esc(f.n)}</h3><p>${fmt(add(d0,f.a*7))} → ${fmt(add(d0,(f.a+f.w)*7-3))} · ${wl(f.w)}</p><p>${tag}</p></div><div><span class="k">Entrega</span><p>${esc(f.e)}</p></div><div><span class="k">O que vocês fazem</span><p>${esc(f.v)}</p></div>`;
+}
+$("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;st.sel=b.dataset.v;st.ph=null;save();draw()});
+$("gantt").addEventListener("click",e=>{const b=e.target.closest(".row");if(!b)return;st.ph=b.dataset.k;save();draw()});
+$("gantt").addEventListener("dblclick",e=>{const b=e.target.closest(".row");if(b&&st.sel==="all"){st.sel=b.dataset.k;st.ph=null;save();draw()}});
+ini.addEventListener("input",()=>{save();draw()});
+function save(){try{localStorage.setItem("roadmap-agencia-v2",JSON.stringify({...st,ini:ini.value}))}catch(_){}}
+function start(d){d=d||{};try{d=Object.keys(d).length?d:JSON.parse(localStorage.getItem("roadmap-agencia-v2")||"{}")}catch(_){}
+if(d.sel&&(d.sel==="all"||P.some(p=>p.id===d.sel)))st.sel=d.sel;if(d.ph!==undefined)st.ph=d.ph;if(d.ini)ini.value=d.ini;draw()}
+window.claude?.hot?.snapshot?.(()=>({...st,ini:ini.value}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
