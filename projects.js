@@ -38,6 +38,7 @@ const PROJECTS = [
         'Conduzi o conceito, o lettering da assinatura e o sistema gráfico que se desdobra em cor, forma e composição. Um sistema que funciona de um pin a um outdoor, passando por mobiliário urbano, peças promocionais e materiais de evento.'
       ],
       quote: 'Ritmos, desafios e oportunidades.',
+      process: ["A versão final não foi a primeira. Na primeira, coloquei uma estrela no pingo do i, pra falar da magia da ilha. A agência achou que ficou infantil.", "Refiz e levei dois caminhos: um mais quadrado e firme, e outro mais dinâmico. Ficou o dinâmico. Ainda teve ajustes com a agência até chegar na assinatura que foi lançada."],
       result: 'Lançada pela Prefeitura em 09/04/2025, a marca é a base do plano de turismo até 2033. No Behance, é o meu projeto mais visto, com 10,7 mil visualizações.'
     },
     en: {
@@ -49,6 +50,7 @@ const PROJECTS = [
         'I led the concept, the signature lettering and a graphic system that unfolds into color, shape and composition. It works from a pin to a billboard, including street furniture, promotional pieces and event materials.'
       ],
       quote: 'Rhythms, challenges and opportunities.',
+      process: ["The final version wasn’t the first one. In the first, I put a star over the i to speak of the island’s magic. The agency felt it looked childish.", "I redid it and brought two directions: one squarer and steadier, and one more dynamic. The dynamic one stayed. It still went through adjustments with the agency before becoming the signature that launched."],
       result: 'Launched by the city on April 9, 2025, the brand guides the tourism plan until 2033. On Behance it is my most viewed project, with 10.7k views.'
     }
   },
@@ -63,6 +65,7 @@ const PROJECTS = [
         'O conceito é o movimento contínuo da água. Dele nasce uma gota em espiral e um selo comemorativo em que o zero vira gota. A tipografia é a Albert Sans, geométrica e clara, e a paleta vai dos azuis institucionais aos verdes de sustentabilidade.'
       ],
       quote: 'O zero dos 20 anos vira gota.',
+      process: ["Eu travei no ícone. O antigo tinha duas setas com água dentro, ligado à ideia de transformação, mas era quadrado e não dizia muito.", "Testei várias versões mantendo as setas, e nenhuma conversava com o conceito da marca, o cuidado em cada gota. Então decidi que o ícone seria literalmente uma gota. A espiral no meio guarda o movimento das setas da marca antiga."],
       result: 'A marca foi lançada em 30/10/2025, na cerimônia de 20 anos da empresa, com cobertura da Prefeitura, do BC Notícias e da ND+. Foi aplicada em outdoor e vídeo.'
     },
     en: {
@@ -74,6 +77,7 @@ const PROJECTS = [
         'The concept is the continuous movement of water. From it came a spiral drop and an anniversary seal where the zero becomes a drop. The typeface is Albert Sans, geometric and clear, and the palette goes from institutional blues to sustainability greens.'
       ],
       quote: 'The zero in 20 becomes a drop.',
+      process: ["I got stuck on the icon. The old one had two arrows with water inside, tied to the idea of transformation, but it was boxy and didn’t say much.", "I tested several versions keeping the arrows, and none of them matched the brand concept, care in every drop. So I decided the icon would literally be a drop. The spiral inside keeps the movement of the old brand’s arrows."],
       result: 'The brand launched on October 30, 2025, at the company’s 20th anniversary ceremony, covered by the city, BC Notícias and ND+. It was applied on billboards and video.'
     }
   },
@@ -88,6 +92,7 @@ const PROJECTS = [
         'O sistema usa duas cores, nude e marrom, e o monograma vira padrão para embalagem e papelaria. Nos rótulos, a mesma lógica se adapta a potes e pouches de tamanhos diferentes, com a fonte MADE Tommy Soft nas informações e um selo redondo que fecha a embalagem.'
       ],
       quote: 'Uma gota dentro do "a". Um ponto no final.',
+      process: ["Aqui o caminho veio cedo. Eu já conhecia uma tipografia com umas bolinhas na estrutura das letras e pensei: vou partir dela.", "Modifiquei o desenho e coloquei uma gota no meio. Essa escolha veio de anos olhando e estudando tipografia."],
       result: 'Uma marca curta, quente e fácil de reconhecer, que virou a base da embalagem e do site.'
     },
     en: {
@@ -99,6 +104,7 @@ const PROJECTS = [
         'The system uses two colors, nude and brown, and the monogram becomes a pattern for packaging and stationery. On the labels, the same logic adapts to jars and pouches of different sizes, with MADE Tommy Soft for information and a round seal that closes the pack.'
       ],
       quote: 'A drop inside the "a". A dot at the end.',
+      process: ["Here the direction came early. I already knew a typeface with small round shapes built into its letters, and thought: I’ll start from it.", "I modified the drawing and placed a drop in the middle. That choice came from years of looking at and studying type."],
       result: 'A short, warm brand that is easy to recognize, and the base for the packaging and the website.'
     }
   },

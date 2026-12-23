@@ -4,8 +4,8 @@
   const project = PROJECTS[index];
   const next = PROJECTS[(index + 1) % PROJECTS.length];
   const ui = {
-    pt: { back: 'Todos os projetos', about: 'Sobre o projeto', images: 'O projeto em', imagesEm: 'imagens.', img: 'imagem', result: 'Resultado', behance: 'Ver no Behance', site: 'Ver o site', next: 'Próximo projeto', close: 'Fechar' },
-    en: { back: 'All projects', about: 'About the project', images: 'The project in', imagesEm: 'images.', img: 'image', result: 'Result', behance: 'View on Behance', site: 'Visit the site', next: 'Next project', close: 'Close' }
+    pt: { back: 'Todos os projetos', about: 'Sobre o projeto', images: 'O projeto em', imagesEm: 'imagens.', img: 'imagem', result: 'Resultado', process: 'Como cheguei lá', behance: 'Ver no Behance', site: 'Ver o site', next: 'Próximo projeto', close: 'Fechar' },
+    en: { back: 'All projects', about: 'About the project', images: 'The project in', imagesEm: 'images.', img: 'image', result: 'Result', process: 'How I got there', behance: 'View on Behance', site: 'Visit the site', next: 'Next project', close: 'Close' }
   };
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const root = document.getElementById('case');
@@ -35,6 +35,7 @@
           ${c.body.slice(0, 1).map(p => `<p class="reveal">${esc(p)}</p>`).join('')}
           <blockquote class="reveal">${esc(c.quote)}</blockquote>
           ${c.body.slice(1).map(p => `<p class="reveal">${esc(p)}</p>`).join('')}
+          ${c.process ? `<div class="proc reveal"><small>${t.process}</small>${c.process.map(p => `<p>${esc(p)}</p>`).join('')}</div>` : ''}
           <div class="res reveal"><small>${t.result}</small>${esc(c.result)}</div>
         </div>
       </section>

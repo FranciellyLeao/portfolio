@@ -75,3 +75,7 @@
 
 .c-cover figure{box-shadow:0 0 80px -30px rgba(91,61,245,.7)}
 .c-prose .lead{color:#fff}
+
+.c-prose .proc{margin-top:2.8rem;padding:1.6rem 1.8rem;border-radius:var(--r);border:1px solid rgba(139,108,255,.45);background:rgba(139,108,255,.08)}
+.c-prose .proc small{display:block;margin-bottom:.7rem;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#b9a6ff}
+.c-prose .proc p{margin:0 0 .9rem}.c-prose .proc p:last-child{margin:0}
