@@ -86,25 +86,25 @@ const PROJECTS = [
     pt: {
       kind: 'Branding e embalagem', year: '', title: 'About Skin', tagline: 'É isso, e ponto.',
       facts: [['Cliente', 'Gabbia Biotecnologia'], ['Meu papel', 'Identidade e rótulos'], ['Onde', 'Sūrya Estúdio']],
-      lead: 'A Gabbia queria uma linha de ingredientes naturais para a pele com cara própria. Natural e premium, mas sem folha verde e sem clichê de cosmético.',
+      lead: 'A Gabbia queria uma linha de ingredientes naturais para a pele com cara própria, natural e premium ao mesmo tempo.',
       body: [
         'O símbolo nasce do "a" de About. Dentro dele, o espaço vazio tem forma de gota, a gota do produto. O ponto final fecha a ideia: uma marca que não precisa explicar demais.',
         'O sistema usa duas cores, nude e marrom, e o monograma vira padrão para embalagem e papelaria. Nos rótulos, a mesma lógica se adapta a potes e pouches de tamanhos diferentes, com a fonte MADE Tommy Soft nas informações e um selo redondo que fecha a embalagem.'
       ],
       quote: 'Uma gota dentro do "a". Um ponto no final.',
-      process: ["A Gabbia queria natural e premium, sem folha e sem clichê de cosmético. Isso já cortava o caminho mais óbvio, que seria um símbolo de planta ao lado do nome.", "Eu já conhecia uma tipografia com formas redondas na estrutura das letras, e aquelas curvas tinham a maciez que a marca pedia. Decidi que a própria letra seria o símbolo. Modifiquei o desenho e coloquei uma gota no espaço vazio do \"a\", a gota do ingrediente. Assim a marca ficou curta, funciona num rótulo pequeno e vira padrão na embalagem sem precisar de mais nada."],
+      process: ["Nesse projeto o caminho veio cedo. Eu já conhecia uma tipografia com umas bolinhas na estrutura das letras e pensei: vou partir dela.", "Em vez de criar um símbolo separado, decidi que a própria letra seria o símbolo. Peguei o \"a\", modifiquei o desenho e coloquei uma gota no espaço vazio dele, a gota do ingrediente. Assim a marca ficou curta, cabe num rótulo pequeno e vira padrão na embalagem."],
       result: 'Uma marca curta, quente e fácil de reconhecer, que virou a base da embalagem e do site.'
     },
     en: {
       kind: 'Branding and packaging', year: '', title: 'About Skin', tagline: 'That’s it. Period.',
       facts: [['Client', 'Gabbia Biotecnologia'], ['My role', 'Identity and labels'], ['Where', 'Sūrya Estúdio']],
-      lead: 'Gabbia wanted a line of natural skin ingredients with a look of its own. Natural and premium, but without green leaves or cosmetic clichés.',
+      lead: 'Gabbia wanted a line of natural skin ingredients with a look of its own, natural and premium at the same time.',
       body: [
         'The symbol comes from the "a" in About. Inside it, the empty space is shaped like a drop, the product’s drop. The final dot closes the idea: a brand that doesn’t need to over-explain.',
         'The system uses two colors, nude and brown, and the monogram becomes a pattern for packaging and stationery. On the labels, the same logic adapts to jars and pouches of different sizes, with MADE Tommy Soft for information and a round seal that closes the pack.'
       ],
       quote: 'A drop inside the "a". A dot at the end.',
-      process: ["Gabbia wanted natural and premium, without leaves or cosmetic clichés. That ruled out the most obvious route, a plant symbol next to the name.", "I already knew a typeface with round shapes built into its letters, and those curves had the softness the brand needed. I decided the letter itself would be the symbol. I modified the drawing and placed a drop in the empty space of the \"a\", the ingredient’s drop. That kept the brand short, readable on a small label, and able to become the packaging pattern with nothing else added."],
+      process: ["In this project the direction came early. I already knew a typeface with small round shapes built into its letters, and thought: I’ll start from it.", "Instead of creating a separate symbol, I decided the letter itself would be the symbol. I took the \"a\", modified the drawing and placed a drop in its empty space, the ingredient’s drop. That kept the brand short, readable on a small label, and able to become the packaging pattern."],
       result: 'A short, warm brand that is easy to recognize, and the base for the packaging and the website.'
     }
   },
