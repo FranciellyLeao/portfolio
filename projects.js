@@ -92,7 +92,7 @@ const PROJECTS = [
         'O sistema usa duas cores, nude e marrom, e o monograma vira padrão para embalagem e papelaria. Nos rótulos, a mesma lógica se adapta a potes e pouches de tamanhos diferentes, com a fonte MADE Tommy Soft nas informações e um selo redondo que fecha a embalagem.'
       ],
       quote: 'Uma gota dentro do "a". Um ponto no final.',
-      process: ["Nesse projeto o caminho veio cedo. Eu já conhecia uma tipografia com umas bolinhas na estrutura das letras e pensei: vou partir dela.", "Em vez de criar um símbolo separado, decidi que a própria letra seria o símbolo. Peguei o \"a\", modifiquei o desenho e coloquei uma gota no espaço vazio dele, a gota do ingrediente. Assim a marca ficou curta, cabe num rótulo pequeno e vira padrão na embalagem."],
+      process: ["Nesse projeto o caminho veio cedo. Eu já conhecia uma tipografia que tinha umas curvas diferentes e pensei: vou partir dela.", "Em vez de criar um símbolo separado, decidi que a própria letra seria o símbolo. Peguei o \"a\", modifiquei o desenho e coloquei uma gota no espaço vazio dele, a gota do ingrediente. Assim a marca ficou curta, cabe num rótulo pequeno e vira padrão na embalagem."],
       result: 'Uma marca curta, quente e fácil de reconhecer, que virou a base da embalagem e do site.'
     },
     en: {
@@ -104,7 +104,7 @@ const PROJECTS = [
         'The system uses two colors, nude and brown, and the monogram becomes a pattern for packaging and stationery. On the labels, the same logic adapts to jars and pouches of different sizes, with MADE Tommy Soft for information and a round seal that closes the pack.'
       ],
       quote: 'A drop inside the "a". A dot at the end.',
-      process: ["In this project the direction came early. I already knew a typeface with small round shapes built into its letters, and thought: I’ll start from it.", "Instead of creating a separate symbol, I decided the letter itself would be the symbol. I took the \"a\", modified the drawing and placed a drop in its empty space, the ingredient’s drop. That kept the brand short, readable on a small label, and able to become the packaging pattern."],
+      process: ["In this project the direction came early. I already knew a typeface with some unusual curves, and thought: I’ll start from it.", "Instead of creating a separate symbol, I decided the letter itself would be the symbol. I took the \"a\", modified the drawing and placed a drop in its empty space, the ingredient’s drop. That kept the brand short, readable on a small label, and able to become the packaging pattern."],
       result: 'A short, warm brand that is easy to recognize, and the base for the packaging and the website.'
     }
   },
