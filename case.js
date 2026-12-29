@@ -73,6 +73,57 @@
         <ul>${f.next.items.map(x => `<li><small>${esc(x[0])}</small><h3>${esc(x[1])}</h3><p>${esc(x[2])}</p></li>`).join('')}</ul></section>`;
   }
 
+  // Case do Hub: a história contada com as peças do próprio Hub (organograma, abas, avisos, camadas, paleta).
+  function hubCase(c) {
+    const h = c.hub, label = x => `<p class="s-label">${esc(x)}</p>`;
+    const eye = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10 5.2A10 10 0 0 1 12 5c6 0 9 7 9 7a16 16 0 0 1-2.6 3.6M6.4 6.6A16 16 0 0 0 3 12s3 7 9 7a9 9 0 0 0 4.2-1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>';
+    return `<div class="h-case">
+      <section class="s-wrap h-start"><figure>${label(h.start.label)}<blockquote>${esc(h.start.quote)}</blockquote><figcaption>${esc(h.start.by)}</figcaption></figure><p>${esc(h.start.text)}</p></section>
+      <section class="s-wrap h-tree"><div class="h-side">${label(h.tree.label)}<h2>${h.tree.title}</h2><p>${esc(h.tree.text)}</p></div>
+        <div class="h-org"><div class="root"><b>${esc(h.tree.root[0])}</b>${esc(h.tree.root[1])}</div><ul>${h.tree.kids.map(k => `<li><b>${esc(k[0])}</b>${esc(k[1])}</li>`).join('')}</ul></div></section>
+      <section class="h-tour"><div>${label(h.tour.label)}<h2>${h.tour.title}</h2>
+        <div class="h-win"><div class="h-tabs" role="tablist" aria-label="${esc(h.tour.label)}">${h.tour.tabs.map((x, i) => `<button type="button" role="tab" id="ht${i}" aria-controls="hp${i}" aria-selected="${!i}" tabindex="${i ? -1 : 0}">${esc(x[0])}</button>`).join('')}</div>
+        ${h.tour.tabs.map((x, i) => `<div role="tabpanel" id="hp${i}" aria-labelledby="ht${i}"${i ? ' hidden' : ''}><button type="button" class="c-frame" data-src="img/${x[1]}.jpg" aria-label="${esc(x[0])}"><img src="img/${x[1]}.jpg" alt="${esc(x[0])}"></button><div><p>${esc(x[2])}</p><p>${esc(x[3])}</p></div></div>`).join('')}</div>
+        <p class="h-more">${esc(h.tour.more)}</p></div></section>
+      <section class="s-wrap h-blue"><div class="h-lead">${label(h.blue.label)}<h2>${h.blue.title}</h2><p>${esc(h.blue.text)}</p></div>
+        <div class="h-test">${[h.blue.a, h.blue.b].map((x, i) => `<div class="${i ? 'yes' : 'no'}"><header><span>${esc(x[0])}</span><code>${x[1]}</code></header><p>${esc(h.blue.sample)}</p><footer><b>${esc(x[2])}</b><span>${esc(x[3])}</span></footer></div>`).join('')}</div>
+        <div class="h-sol"><h3>${esc(h.blue.sol)}</h3><p>${esc(h.blue.solP)}</p></div>
+        <ol>${h.blue.dates.map(d => `<li><b>${esc(d[0])}</b>${esc(d[1])}</li>`).join('')}</ol></section>
+      <section class="h-err"><div>${label(h.err.label)}<h2>${h.err.title}</h2>
+        <div class="h-pile">${h.err.wins.map(w => `<article><header><span>${esc(w[0])}</span><i aria-hidden="true">✕</i></header><h3>${esc(w[1])}</h3><p>${esc(w[2])}</p><p class="fix"><b>${esc(h.err.ok)}</b>${esc(w[3])}</p></article>`).join('')}</div>
+        <div class="h-saga"><h3>${esc(h.err.saga[0])}</h3><ol>${h.err.saga[1].map(x => `<li>${esc(x)}</li>`).join('')}</ol></div></div></section>
+      <section class="s-wrap h-cuts"><div class="h-side">${label(h.cuts.label)}<p class="big">${esc(h.cuts.text)}</p></div>
+        <div class="h-layers"><h2>${esc(h.cuts.title)} <span>${h.cuts.items.length}</span></h2><ul>${h.cuts.items.map(x => `<li>${eye}<div><b>${esc(x[0])}</b>${esc(x[2])}</div><time>${esc(x[1])}</time></li>`).join('')}</ul></div></section>
+      <section class="s-wrap h-audit">${label(h.audit.label)}<h2>${h.audit.title}</h2>
+        <div><div class="h-paper"><h3>${esc(h.audit.aug[0])}</h3><p>${esc(h.audit.aug[1])}</p><ul>${h.audit.aug[2].map(x => `<li><span>${esc(x[0])}</span><b>${esc(x[1])}</b></li>`).join('')}</ul></div>
+        <div class="h-score"><h3>${esc(h.audit.sep[0])}</h3><p class="n"><b>${esc(h.audit.sep[1])}</b> ${esc(h.audit.sep[2])}</p><p>${esc(h.audit.sep[3])}</p><ul>${h.audit.sep[4].map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div></section>
+      <section class="s-wrap h-ba">${label(h.ba.label)}<dl>${h.ba.rows.map(r => `<div><dt>${esc(r[0])}${r[3] ? `<small>${esc(r[3])}</small>` : ''}</dt><dd><span>${esc(r[1])}</span><i aria-hidden="true">→</i><b>${esc(r[2])}</b></dd></div>`).join('')}</dl></section>
+      <section class="h-rules"><div>${label(h.rules.label)}<h2>${h.rules.title}</h2><ol>${h.rules.items.map(x => `<li><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p></li>`).join('')}</ol></div></section>
+      <section class="s-wrap h-months">${label(h.time.label)}<h2>${esc(h.time.title)}</h2><div>${h.time.months.map(m => `<article><h3>${esc(m[0])}</h3><p>${m[1].map(e => `<b>${esc(e[0])}</b> ${esc(e[1])}`).join(' ')}</p></article>`).join('')}</div></section>
+      <section class="s-wrap h-pal">${label(h.nums.label)}<ul>${h.nums.items.map(n => `<li><b>${esc(n[0])}</b><div><h3>${esc(n[1])}</h3><p>${esc(n[2])}</p></div></li>`).join('')}</ul></section>
+      <section class="s-wrap h-team"><div>${label(h.team.label)}<blockquote>${esc(h.team.quote)}</blockquote><p>${esc(h.team.text)}</p></div><dl>${h.team.who.map(w => `<div><dt>${esc(w[0])}</dt><dd>${esc(w[1])}</dd></div>`).join('')}</dl></section>
+      <section class="h-learn"><div>${label(h.learn.label)}<h2>${esc(h.learn.big)}</h2><ul>${h.learn.items.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></section>
+      <section class="s-wrap h-next"><h2>${esc(h.next.label)}</h2>${h.next.cols.map(k => `<div><h3>${esc(k[0])}</h3><ul>${k[1].map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</section>
+    </div>`;
+  }
+
+  function wireTabs() {
+    const tabs = [...root.querySelectorAll('.h-tabs [role="tab"]')];
+    const pick = (i, focus) => tabs.forEach((b, k) => {
+      const on = k === i;
+      b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1;
+      root.querySelector('#' + b.getAttribute('aria-controls')).hidden = !on;
+      if (on && focus) b.focus();
+    });
+    tabs.forEach((b, i) => {
+      b.addEventListener('click', () => pick(i));
+      b.addEventListener('keydown', e => {
+        const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+        if (d) { e.preventDefault(); pick((i + d + tabs.length) % tabs.length, true); }
+      });
+    });
+  }
+
   function render(lang) {
     const L = lang === 'pt' ? 'pt' : 'en';
     const c = project[L], t = ui[L], n = next[L];
@@ -90,7 +141,7 @@
         <dl class="c-facts">${c.facts.map(f => `<div><dt>${esc(f[0])}</dt><dd>${esc(f[1])}</dd></div>`).join('')}</dl>
       </section>
       <div class="c-cover"><figure><img src="img/${project.cover}.jpg" alt="${esc(c.title)}"${project.coverPos ? ` style="object-position:${project.coverPos};transform-origin:${project.coverPos}"` : ''}></figure></div>
-      ${c.full ? full(c, t) : `<section class="c-text">
+      ${c.hub ? hubCase(c) : c.full ? full(c, t) : `<section class="c-text">
         <aside><p>${t.about}</p><span>${esc(c.kind)}<br>${c.facts.map(f => esc(f[1])).join('<br>')}</span></aside>
         <div class="c-prose">
           <p class="lead reveal">${esc(c.lead)}</p>
@@ -114,6 +165,7 @@
 
   function wire() {
     const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible', 'in'); io.unobserve(e.target); } }), { threshold: .15 });
+    wireTabs();
     root.querySelectorAll('.reveal').forEach(el => io.observe(el));
     const lb = root.querySelector('#lb'), lbImg = lb.querySelector('img');
     root.querySelectorAll('.c-frame').forEach(f => f.addEventListener('click', () => { lbImg.src = f.dataset.src; lb.classList.add('on'); lb.querySelector('button').focus(); }));

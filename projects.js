@@ -1138,6 +1138,1292 @@ const PROJECTS = [
     }
   },
   {
+ "id": "hub",
+ "cover": "hub1",
+ "coverPos": "0 0",
+ "gallery": [
+  "hub1",
+  "hub2",
+  "hub3",
+  "hub4",
+  "hub5"
+ ],
+ "pt": {
+  "kind": "Marca e Design Ops",
+  "year": "2026",
+  "title": "Hub BioSyn",
+  "tagline": "Era pra ser SÓ organizar a marca.",
+  "facts": [
+   [
+    "Empresa",
+    "BioSyn Saúde Animal"
+   ],
+   [
+    "Meu papel",
+    "Marca, produto e design"
+   ],
+   [
+    "Onde",
+    "No ar, em uso pelo marketing"
+   ],
+   [
+    "Ano",
+    "2026"
+   ]
+  ],
+  "lead": "A marca existia, mas as regras estavam difíceis de achar e de usar. O Hub junta tudo num lugar só: a consulta da marca e um gerador onde o material já nasce no padrão.",
+  "body": [
+   "Consulta da marca, gerador de materiais com IA, editor, histórico e relatórios."
+  ],
+  "quote": "Automatizar o caos continua sendo caos. Só que mais rápido.",
+  "result": "No ar, em uso pelo time de marketing.",
+  "hub": {
+   "start": {
+    "label": "Março de 2026",
+    "quote": "O problema não está na ausência de marca, mas na falta de formalização, acessibilidade e operacionalização dessas diretrizes.",
+    "by": "Do documento que abriu o projeto",
+    "text": "A marca existia. O que não existia era um lugar pra ela. Então os pedidos vinham com cor fora do sistema, a decisão saía no gosto pessoal, e era difícil defender um não."
+   },
+   "tree": {
+    "label": "O organograma",
+    "title": "Primeiro, pus <em>ordem na casa.</em>",
+    "root": [
+     "BioSyn",
+     "A marca-mãe"
+    ],
+    "kids": [
+     [
+      "Programas internos",
+      "Pro time de dentro"
+     ],
+     [
+      "Programas comerciais",
+      "Pros distribuidores"
+     ],
+     [
+      "Submarcas",
+      "Com identidade própria"
+     ],
+     [
+      "Linhas de produto",
+      "Por espécie"
+     ]
+    ],
+    "text": "Uma página simples, de 3 de junho, onde cada bloco abre com um clique. Um mês depois, eu estava construindo o Hub. Em agosto, o organograma ganhou uma página dentro dele, com 12 programas."
+   },
+   "tour": {
+    "label": "O Hub por dentro",
+    "title": "Aí eu tive umas ideias <em>bem mirabolantes.</em>",
+    "tabs": [
+     [
+      "Gerador",
+      "hub2",
+      "A pessoa escolhe a linha, o contexto e o tipo, e descreve o que precisa. A IA monta a peça com os modelos da marca.",
+      "Dá pra anexar Word, PDF, PowerPoint e Excel como base, ou abrir o modelo em branco, sem IA."
+     ],
+     [
+      "Editor",
+      "hub3",
+      "Clica no texto e edita ali mesmo. Move, gira, troca o fundo, organiza as camadas.",
+      "Baixa em PDF, PowerPoint editável, PNG e JPG."
+     ],
+     [
+      "Design System",
+      "hub4",
+      "A consulta da marca: arquitetura, logos, ícones, fotografia, voz e tom, cores, tipografia e espaçamento.",
+      "Tem também os modelos prontos e uma central de downloads."
+     ],
+     [
+      "Histórico",
+      "hub5",
+      "Tudo o que já foi criado, com busca e filtros.",
+      "Dá pra abrir de novo, compartilhar por link e ver as versões."
+     ]
+    ],
+    "more": "E tem os Relatórios, que juntam dados de três ferramentas num documento já no padrão da marca, em PDF ou Word."
+   },
+   "blue": {
+    "label": "A história do azul",
+    "title": "O azul da marca <em>não dava pra ler.</em>",
+    "text": "Em fundo e forma grande, ele é lindo. Em texto pequeno no fundo branco, falta contraste. A regra de acessibilidade pede 4,5 pra 1.",
+    "a": [
+     "O azul da marca",
+     "#0088CB",
+     "3,9 : 1",
+     "Não passa"
+    ],
+    "b": [
+     "O azul do texto",
+     "#006DA3",
+     "5,65 : 1",
+     "Passa"
+    ],
+    "sample": "Dá pra ler isso aqui sem apertar os olhos?",
+    "sol": "A marca não mudou de cor.",
+    "solP": "O azul continua nos fundos, nas bordas e nos ícones grandes. O texto azul ganhou um tom mais escuro do mesmo azul. Os cinzas claros também foram corrigidos.",
+    "dates": [
+     [
+      "21/08",
+      "Os primeiros textos, no Design System e na tela inicial."
+     ],
+     [
+      "18/09",
+      "A tela inicial, o editor e mais 25 pontos em outras páginas."
+     ],
+     [
+      "29/09",
+      "O editor passa a avisar quando um texto fica com pouco contraste."
+     ],
+     [
+      "29/12",
+      "Montando este case, achei azul antigo no menu e em mais três telas. Corrigi. Está na versão de teste."
+     ]
+    ]
+   },
+   "err": {
+    "label": "O que deu errado",
+    "title": "Deu ruim <em>umas boas vezes.</em>",
+    "ok": "Como resolvi",
+    "wins": [
+     [
+      "08/07",
+      "O texto se escrevia ao contrário",
+      "As letras entravam na ordem inversa. Depois, os textos sumiam.",
+      "Foram várias tentativas no mesmo dia. Hoje é só clicar e editar no lugar."
+     ],
+     [
+      "14 e 16/07",
+      "Erro 404",
+      "O site saiu do ar. A ligação entre o código e a publicação tinha quebrado.",
+      "Reconectei o projeto e publiquei de novo."
+     ],
+     [
+      "04 e 05/08",
+      "Todo mundo editando, ninguém digitando",
+      "Quando liberei várias pessoas ao mesmo tempo, a digitação parou de funcionar direito.",
+      "Desfiz tudo e refiz de outro jeito."
+     ],
+     [
+      "09/10",
+      "O PDF aprovado estava quebrado",
+      "A checagem automática disse que estava tudo certo. Eu abri o arquivo e as palavras estavam uma em cima da outra.",
+      "Ela olhava a tela, não o arquivo. Agora só vale depois de abrir o que foi baixado."
+     ],
+     [
+      "Até 18/11",
+      "Não baixava",
+      "O login novo causou uma falha na hora de baixar os arquivos.",
+      "Correção de urgência. No mesmo dia, arrumei o A4, que saía no tamanho errado."
+     ],
+     [
+      "Até 08/12",
+      "O Hub me barrou",
+      "Ele impedia o download quando achava algo fora do manual. Travou um teste meu.",
+      "Ele não pode impedir a pessoa de baixar. Ele tem que avisar."
+     ]
+    ],
+    "saga": [
+     "A saga dos ícones",
+     [
+      "A IA desenhava os ícones do zero. Saíam feios ou irreconhecíveis.",
+      "Um erro deixava todos pretos.",
+      "A IA parou de desenhar. Passou a escolher numa biblioteca pronta.",
+      "Uma galinha foi desenhada à mão. Durou um dia.",
+      "Vieram 16 ícones próprios, aprovados. Do lado dos outros, destoavam. Tirei.",
+      "Pausei o gerador de ícones. O banco de ícones ficou."
+     ]
+    ]
+   },
+   "cuts": {
+    "label": "O que eu tirei",
+    "title": "Camadas ocultas",
+    "text": "Tudo isso já esteve no Hub, ou quase. Está desligado, e cada um tem um motivo.",
+    "items": [
+     [
+      "Imagens feitas por IA",
+      "17/07",
+      "Decidi não seguir"
+     ],
+     [
+      "Ícones próprios",
+      "01/10",
+      "Destoavam dos demais"
+     ],
+     [
+      "Chamados por outra ferramenta",
+      "02/10",
+      "O time já tinha um caminho próprio"
+     ],
+     [
+      "Site sem login",
+      "22/10",
+      "Faltava controle de acesso"
+     ],
+     [
+      "Login com a conta Microsoft",
+      "22/10",
+      "Dependia de liberação da TI"
+     ],
+     [
+      "Pedidos de demanda",
+      "22/10",
+      "Viraram outro produto"
+     ],
+     [
+      "Motor de layout novo",
+      "26/11",
+      "O anterior era mais bonito"
+     ],
+     [
+      "Trava no download",
+      "08/12",
+      "Atrapalhava quem precisava do arquivo"
+     ],
+     [
+      "Listras e fios azuis",
+      "Dezembro",
+      "Não são da marca e davam cara de IA"
+     ],
+     [
+      "Logo nas faixas de e-mail",
+      "14/12",
+      "Desalinhava o texto"
+     ],
+     [
+      "Layout Esteira",
+      "17/12",
+      "Saiu dos materiais novos"
+     ],
+     [
+      "Aviso de espaçamento",
+      "18/12",
+      "Não quis"
+     ],
+     [
+      "Linha de fonte nas páginas",
+      "29/12",
+      "Ficou feia"
+     ]
+    ]
+   },
+   "audit": {
+    "label": "Duas revisões",
+    "title": "Fui atrás <em>do que estava ruim.</em>",
+    "aug": [
+     "Agosto",
+     "Uma auditoria no Hub inteiro. A primeira rodada mudou pouco, e eu cobrei mais.",
+     [
+      [
+       "Cinza claro demais em uns 40 pontos",
+       "Corrigido"
+      ],
+      [
+       "Quem usa teclado não via onde estava",
+       "Contorno azul em tudo"
+      ],
+      [
+       "Emoji no lugar de ícone",
+       "Ícones de verdade"
+      ],
+      [
+       "Botão pequeno pro dedo",
+       "Aumentados"
+      ],
+      [
+       "Tela parada durante a geração",
+       "Animação e mensagem"
+      ],
+      [
+       "Seleção laranja num lugar, azul em outro",
+       "Azul em todos"
+      ],
+      [
+       "Avisos feios do navegador",
+       "Com a cara da marca"
+      ],
+      [
+       "“Em breve” quando era erro",
+       "Mostra o erro e tenta de novo"
+      ],
+      [
+       "Tabela cortada no celular",
+       "Mostra tudo, empilhado"
+      ],
+      [
+       "Formulário sem indicar a etapa",
+       "Linha, Contexto e Tipo"
+      ],
+      [
+       "11 partes de código sem uso",
+       "Removidas"
+      ]
+     ]
+    ],
+    "sep": [
+     "Setembro",
+     "7,2",
+     "de 10",
+     "Foi a nota da tela inicial na segunda revisão. No dia seguinte, mudou bastante coisa.",
+     [
+      "Ilustração própria no topo, com ícones de saúde animal",
+      "Destaque pro cartão do Gerador",
+      "Rodapé legível, com links úteis",
+      "Telas de carregamento"
+     ]
+    ]
+   },
+   "ba": {
+    "label": "Antes e depois",
+    "rows": [
+     [
+      "Layouts de apresentação",
+      "9",
+      "29",
+      ""
+     ],
+     [
+      "PDF da apresentação completa",
+      "240 MB",
+      "2,8 MB",
+      "Na versão de teste"
+     ],
+     [
+      "PowerPoint baixado",
+      "Uma imagem por slide",
+      "Texto e objeto editáveis",
+      ""
+     ],
+     [
+      "Cor e logo",
+      "Gosto pessoal",
+      "Regra escrita, com o motivo",
+      ""
+     ]
+    ]
+   },
+   "time": {
+    "label": "Mês a mês",
+    "title": "De março a dezembro",
+    "months": [
+     [
+      "Mar",
+      [
+       [
+        "31",
+        "Projeto de governança, com 7 fases e 8 entregáveis."
+       ]
+      ]
+     ],
+     [
+      "Jun",
+      [
+       [
+        "03",
+        "Organograma interativo da marca."
+       ]
+      ]
+     ],
+     [
+      "Jul",
+      [
+       [
+        "08",
+        "Já existia um protótipo pequeno. Refiz como site completo."
+       ],
+       [
+        "09",
+        "Design System com menu lateral e tela inicial nova."
+       ],
+       [
+        "17 e 18",
+        "No ar no endereço atual, com histórico e links."
+       ],
+       [
+        "23",
+        "Dá pra anexar arquivos como base."
+       ],
+       [
+        "27 e 28",
+        "PowerPoint editável e primeiros relatórios."
+       ],
+       [
+        "29 e 30",
+        "Editor no estilo Canva."
+       ]
+      ]
+     ],
+     [
+      "Ago",
+      [
+       [
+        "04 e 05",
+        "Várias pessoas editando juntas."
+       ],
+       [
+        "06",
+        "Ajustes de uso e versão pra celular."
+       ],
+       [
+        "14 a 17",
+        "Convite, documento A4, guia, cartão e apresentações entram no gerador."
+       ],
+       [
+        "24",
+        "Todos os modelos realinhados ao desenho original."
+       ],
+       [
+        "26",
+        "Página de Arquitetura de marca."
+       ],
+       [
+        "26 e 27",
+        "Relatórios com dados reais."
+       ]
+      ]
+     ],
+     [
+      "Set",
+      [
+       [
+        "17",
+        "Revisão de interface."
+       ],
+       [
+        "18",
+        "Azul corrigido e nova imagem na tela inicial."
+       ],
+       [
+        "25",
+        "Páginas de pedidos e de acompanhamento."
+       ]
+      ]
+     ],
+     [
+      "Out",
+      [
+       [
+        "15",
+        "Nova forma de exportar."
+       ],
+       [
+        "22",
+        "Login próprio. As demandas viram outro projeto."
+       ],
+       [
+        "27",
+        "A equipe já está usando. Mudança nova só vai pro ar depois de testada."
+       ]
+      ]
+     ],
+     [
+      "Nov",
+      [
+       [
+        "19",
+        "Regra permanente: não quebrar o que já funciona."
+       ],
+       [
+        "25",
+        "Escopo congelado, pra terminar o que existe."
+       ],
+       [
+        "26",
+        "Editor aprovado."
+       ]
+      ]
+     ],
+     [
+      "Dez",
+      [
+       [
+        "09 a 16",
+        "Novas versões dos layouts, revisadas uma a uma."
+       ],
+       [
+        "29",
+        "Abrir Photoshop e Illustrator como material editável, em teste."
+       ]
+      ]
+     ]
+    ]
+   },
+   "rules": {
+    "label": "Decisões",
+    "title": "As regras <em>da casa.</em>",
+    "items": [
+     [
+      "A marca vence qualquer regra de fora.",
+      "Boa prática só entra quando combina com o manual."
+     ],
+     [
+      "A IA monta, a pessoa decide.",
+      "Ela não substitui a criação."
+     ],
+     [
+      "Avisar, sem bloquear.",
+      "O Hub aponta o problema e deixa a pessoa seguir."
+     ],
+     [
+      "Programa não tem logo próprio.",
+      "Todos usam a marca BioSyn e uma cor de assinatura. Assim não nascem marcas paralelas."
+     ],
+     [
+      "Funcionar não basta. Tem que ser fluido.",
+      "A minha referência de facilidade é o Canva."
+     ],
+     [
+      "Vale pra todos os materiais.",
+      "Uma melhoria não fica só na apresentação."
+     ],
+     [
+      "Um não atrasa o outro.",
+      "Editor e motor de layout são aprovados separados."
+     ],
+     [
+      "Desenho antes de mudar o visual.",
+      "Evita fazer e desfazer."
+     ],
+     [
+      "Publicar só com autorização.",
+      "Desde que o time começou a usar, tudo é testado antes."
+     ]
+    ]
+   },
+   "nums": {
+    "label": "Os números, na paleta",
+    "items": [
+     [
+      "680",
+      "Alterações no código",
+      "De 31/03 a 29/12. Inclui partes que depois saíram do Hub."
+     ],
+     [
+      "74",
+      "Dias de trabalho no código",
+      "Dias diferentes com alteração registrada."
+     ],
+     [
+      "57",
+      "Pacotes de mudança",
+      "Também inclui o que saiu depois."
+     ],
+     [
+      "20",
+      "Roteiros de teste",
+      "Testam o editor antes de cada entrega."
+     ],
+     [
+      "12",
+      "Programas da marca",
+      "Organizados na Arquitetura de marca."
+     ],
+     [
+      "8",
+      "Contas no lançamento do login",
+      "Eu e mais 7 pessoas do marketing."
+     ]
+    ]
+   },
+   "team": {
+    "label": "O time",
+    "quote": "Vocês foram promovidos a testadores oficiais.",
+    "text": "Foi com essa frase que o time recebeu o Hub. Os três primeiros relatos foram uma senha que não entrava, um PowerPoint que não gerou e um material que só baixava em PDF.",
+    "who": [
+     [
+      "Eu",
+      "O problema, a arquitetura da marca, as regras, os modelos e o que entra ou sai. Testei, reprovei e aprovei."
+     ],
+     [
+      "IA",
+      "Escreveu quase todo o código comigo orientando. Usei o Claude, e o Antigravity em uma parte."
+     ],
+     [
+      "Marketing",
+      "A liderança acompanhou e alinhou. O time testou e deu feedback."
+     ],
+     [
+      "TI",
+      "Liberação de acessos."
+     ]
+    ]
+   },
+   "learn": {
+    "label": "O que aprendi",
+    "big": "Automatizar o caos continua sendo caos. Só que mais rápido.",
+    "items": [
+     "Padronizar antes de automatizar.",
+     "Centralizar sem engessar.",
+     "Validar antes de escalar.",
+     "Teste automático não substitui abrir o arquivo e olhar.",
+     "A IA escolhe melhor do que desenha.",
+     "Acessibilidade não pede outra cor de marca. Pede saber onde usar cada tom."
+    ]
+   },
+   "next": {
+    "label": "O que vem agora",
+    "cols": [
+     [
+      "Em teste",
+      [
+       "Abrir arquivos de Photoshop e Illustrator",
+       "Modelos organizados por categoria",
+       "Carrossel cortado certinho em telas",
+       "Avisos de layout no editor",
+       "Página de um número só"
+      ]
+     ],
+     [
+      "Na lista",
+      [
+       "Trocar o fundo em mais modelos",
+       "Formas editáveis no PowerPoint",
+       "Novidades e ajuda dentro do Hub",
+       "Liberar outros contextos além do institucional"
+      ]
+     ]
+    ]
+   }
+  }
+ },
+ "en": {
+  "kind": "Brand and Design Ops",
+  "year": "2026",
+  "title": "BioSyn Hub",
+  "tagline": "It was ONLY supposed to organize the brand.",
+  "facts": [
+   [
+    "Company",
+    "BioSyn Animal Health"
+   ],
+   [
+    "My role",
+    "Brand, product and design"
+   ],
+   [
+    "Where",
+    "Live, used by marketing"
+   ],
+   [
+    "Year",
+    "2026"
+   ]
+  ],
+  "lead": "The brand existed, but its rules were hard to find and to use. The Hub brings it all together: a place to look up the brand and a generator where materials are born on-brand.",
+  "body": [
+   "Brand guidelines, AI material generator, editor, history and reports."
+  ],
+  "quote": "Automating chaos is still chaos. Only faster.",
+  "result": "Live, used by the marketing team.",
+  "hub": {
+   "start": {
+    "label": "March 2026",
+    "quote": "The problem is not the lack of a brand, but that its guidelines are not formalized, accessible or put into practice.",
+    "by": "From the document that opened the project, translated",
+    "text": "The brand existed. What didn’t exist was a place for it. So requests came with off-system colors, decisions came down to personal taste, and it was hard to defend a no."
+   },
+   "tree": {
+    "label": "The brand chart",
+    "title": "First, I put <em>the house in order.</em>",
+    "root": [
+     "BioSyn",
+     "The parent brand"
+    ],
+    "kids": [
+     [
+      "Internal programs",
+      "For the team inside"
+     ],
+     [
+      "Commercial programs",
+      "For distributors"
+     ],
+     [
+      "Sub-brands",
+      "With their own identity"
+     ],
+     [
+      "Product lines",
+      "By species"
+     ]
+    ],
+    "text": "A simple page, from June 3, where each block opens with a click. A month later, I was building the Hub. In August, the chart got its own page inside it, with 12 programs."
+   },
+   "tour": {
+    "label": "Inside the Hub",
+    "title": "Then I had some <em>pretty wild ideas.</em>",
+    "tabs": [
+     [
+      "Generator",
+      "hub2",
+      "You choose the line, the context and the type, and describe what you need. AI builds the piece with the brand’s templates.",
+      "You can attach Word, PDF, PowerPoint and Excel as a base, or open a blank template, with no AI."
+     ],
+     [
+      "Editor",
+      "hub3",
+      "Click the text and edit it right there. Move, rotate, change the background, organize the layers.",
+      "Download as PDF, editable PowerPoint, PNG and JPG."
+     ],
+     [
+      "Design System",
+      "hub4",
+      "Where you look up the brand: architecture, logos, icons, photography, voice and tone, colors, typography and spacing.",
+      "It also has ready-made templates and a download center."
+     ],
+     [
+      "History",
+      "hub5",
+      "Everything that has been created, with search and filters.",
+      "You can open it again, share it with a link and see its versions."
+     ]
+    ],
+    "more": "There are Reports too, which bring data from three tools into one on-brand document, in PDF or Word."
+   },
+   "blue": {
+    "label": "The story of the blue",
+    "title": "You couldn’t read <em>the brand’s blue.</em>",
+    "text": "On backgrounds and large shapes, it’s beautiful. In small text on white, it lacks contrast. The accessibility rule asks for 4.5 to 1.",
+    "a": [
+     "The brand blue",
+     "#0088CB",
+     "3.9 : 1",
+     "Fails"
+    ],
+    "b": [
+     "The text blue",
+     "#006DA3",
+     "5.65 : 1",
+     "Passes"
+    ],
+    "sample": "Can you read this without squinting?",
+    "sol": "The brand didn’t change color.",
+    "solP": "The blue stays on backgrounds, borders and large icons. Blue text got a darker shade of the same blue. The light grays were fixed too.",
+    "dates": [
+     [
+      "Aug 21",
+      "The first texts, in the Design System and home screen."
+     ],
+     [
+      "Sep 18",
+      "The home screen, the editor and 25 more spots on other pages."
+     ],
+     [
+      "Sep 29",
+      "The editor starts warning when a text has low contrast."
+     ],
+     [
+      "Dec 29",
+      "While putting this case together, I found the old blue in the menu and on three more screens. I fixed it. It’s in the test version."
+     ]
+    ]
+   },
+   "err": {
+    "label": "What went wrong",
+    "title": "It broke <em>quite a few times.</em>",
+    "ok": "How I fixed it",
+    "wins": [
+     [
+      "Jul 8",
+      "Text typed itself backwards",
+      "Letters came in reverse order. Then the texts disappeared.",
+      "It took many attempts that day. Now you just click and edit in place."
+     ],
+     [
+      "Jul 14 and 16",
+      "Error 404",
+      "The site went down. The link between the code and the publishing had broken.",
+      "I reconnected the project and published again."
+     ],
+     [
+      "Aug 4–5",
+      "Everyone editing, nobody typing",
+      "When I let several people in at once, typing stopped working properly.",
+      "I undid it all and rebuilt it another way."
+     ],
+     [
+      "Oct 9",
+      "The approved PDF was broken",
+      "The automatic check said all was fine. I opened the file and the words were on top of each other.",
+      "It looked at the screen, not the file. Now it only counts after opening the download."
+     ],
+     [
+      "Until Nov 18",
+      "It wouldn’t download",
+      "The new login caused a failure when downloading files.",
+      "An urgent fix. That same day, I fixed A4, which came out the wrong size."
+     ],
+     [
+      "Until Dec 8",
+      "The Hub blocked me",
+      "It stopped the download whenever it found something off the guidelines. It blocked one of my own tests.",
+      "It can’t stop people from downloading. It has to warn them."
+     ]
+    ],
+    "saga": [
+     "The icon saga",
+     [
+      "AI drew the icons from scratch. They came out ugly or unrecognizable.",
+      "A bug turned them all black.",
+      "AI stopped drawing. It started choosing from a ready-made library.",
+      "A chicken was drawn by hand. It lasted one day.",
+      "Then came 16 icons of our own, approved. Next to the others, they looked off. I removed them.",
+      "I paused the icon generator. The icon library stayed."
+     ]
+    ]
+   },
+   "cuts": {
+    "label": "What I removed",
+    "title": "Hidden layers",
+    "text": "All of this was in the Hub, or almost. It’s switched off, and each one has a reason.",
+    "items": [
+     [
+      "AI-made images",
+      "Jul 17",
+      "I chose not to go on"
+     ],
+     [
+      "Our own icons",
+      "Oct 1",
+      "They didn’t match the rest"
+     ],
+     [
+      "Tickets through another tool",
+      "Oct 2",
+      "The team already had its own path"
+     ],
+     [
+      "A site with no login",
+      "Oct 22",
+      "It lacked access control"
+     ],
+     [
+      "Microsoft account login",
+      "Oct 22",
+      "It depended on IT"
+     ],
+     [
+      "Work requests",
+      "Oct 22",
+      "They became another product"
+     ],
+     [
+      "New layout engine",
+      "Nov 26",
+      "The previous one looked better"
+     ],
+     [
+      "Download lock",
+      "Dec 8",
+      "It got in people’s way"
+     ],
+     [
+      "Blue stripes and lines",
+      "December",
+      "Not from the brand, and they looked AI-made"
+     ],
+     [
+      "Logo on email banners",
+      "Dec 14",
+      "It misaligned the text"
+     ],
+     [
+      "Conveyor layout",
+      "Dec 17",
+      "Left out of new materials"
+     ],
+     [
+      "Spacing warning",
+      "Dec 18",
+      "I didn’t want it"
+     ],
+     [
+      "Source line on pages",
+      "Dec 29",
+      "It looked ugly"
+     ]
+    ]
+   },
+   "audit": {
+    "label": "Two reviews",
+    "title": "I went looking <em>for what was bad.</em>",
+    "aug": [
+     "August",
+     "An audit of the whole Hub. The first round changed little, so I asked for more.",
+     [
+      [
+       "Gray too light in some 40 spots",
+       "Fixed"
+      ],
+      [
+       "Keyboard users couldn’t see where they were",
+       "Blue outline everywhere"
+      ],
+      [
+       "Emoji instead of icons",
+       "Real icons"
+      ],
+      [
+       "Buttons too small for a finger",
+       "Made larger"
+      ],
+      [
+       "Frozen screen while generating",
+       "Animation and message"
+      ],
+      [
+       "Orange selection here, blue there",
+       "Blue everywhere"
+      ],
+      [
+       "Ugly browser alerts",
+       "In the brand’s style"
+      ],
+      [
+       "“Coming soon” when it was an error",
+       "Shows the error and retries"
+      ],
+      [
+       "Table cut off on phones",
+       "Shows everything, stacked"
+      ],
+      [
+       "Form with no step indicator",
+       "Line, Context and Type"
+      ],
+      [
+       "11 unused pieces of code",
+       "Removed"
+      ]
+     ]
+    ],
+    "sep": [
+     "September",
+     "7.2",
+     "out of 10",
+     "That was the home screen’s score in the second review. The next day, a lot changed.",
+     [
+      "An illustration of our own at the top, with animal health icons",
+      "The Generator card stands out",
+      "A readable footer, with useful links",
+      "Loading screens"
+     ]
+    ]
+   },
+   "ba": {
+    "label": "Before and after",
+    "rows": [
+     [
+      "Presentation layouts",
+      "9",
+      "29",
+      ""
+     ],
+     [
+      "Full presentation PDF",
+      "240 MB",
+      "2.8 MB",
+      "In the test version"
+     ],
+     [
+      "Downloaded PowerPoint",
+      "One image per slide",
+      "Editable text and objects",
+      ""
+     ],
+     [
+      "Color and logo",
+      "Personal taste",
+      "A written rule, with its reason",
+      ""
+     ]
+    ]
+   },
+   "time": {
+    "label": "Month by month",
+    "title": "From March to December",
+    "months": [
+     [
+      "Mar",
+      [
+       [
+        "31",
+        "Governance project, with 7 phases and 8 deliverables."
+       ]
+      ]
+     ],
+     [
+      "Jun",
+      [
+       [
+        "3",
+        "Interactive brand chart."
+       ]
+      ]
+     ],
+     [
+      "Jul",
+      [
+       [
+        "8",
+        "There was already a small prototype. I rebuilt it as a full site."
+       ],
+       [
+        "9",
+        "Design System with a side menu and a new home screen."
+       ],
+       [
+        "17–18",
+        "Live at its current address, with history and links."
+       ],
+       [
+        "23",
+        "You can attach files as a base."
+       ],
+       [
+        "27–28",
+        "Editable PowerPoint and the first reports."
+       ],
+       [
+        "29–30",
+        "A Canva-style editor."
+       ]
+      ]
+     ],
+     [
+      "Aug",
+      [
+       [
+        "4–5",
+        "Several people editing together."
+       ],
+       [
+        "6",
+        "Usability fixes and a phone version."
+       ],
+       [
+        "14–17",
+        "Invitation, A4 document, guide, card and presentations enter the generator."
+       ],
+       [
+        "24",
+        "All templates realigned to the original design."
+       ],
+       [
+        "26",
+        "Brand architecture page."
+       ],
+       [
+        "26–27",
+        "Reports with real data."
+       ]
+      ]
+     ],
+     [
+      "Sep",
+      [
+       [
+        "17",
+        "Interface review."
+       ],
+       [
+        "18",
+        "Blue fixed and a new image on the home screen."
+       ],
+       [
+        "25",
+        "Request and tracking pages."
+       ]
+      ]
+     ],
+     [
+      "Oct",
+      [
+       [
+        "15",
+        "A new way to export."
+       ],
+       [
+        "22",
+        "Its own login. Requests become another project."
+       ],
+       [
+        "27",
+        "The team is already using it. New changes only go live after testing."
+       ]
+      ]
+     ],
+     [
+      "Nov",
+      [
+       [
+        "19",
+        "Permanent rule: don’t break what already works."
+       ],
+       [
+        "25",
+        "Scope frozen, to finish what exists."
+       ],
+       [
+        "26",
+        "Editor approved."
+       ]
+      ]
+     ],
+     [
+      "Dec",
+      [
+       [
+        "9–16",
+        "New versions of the layouts, reviewed one by one."
+       ],
+       [
+        "29",
+        "Opening Photoshop and Illustrator files as editable material, in testing."
+       ]
+      ]
+     ]
+    ]
+   },
+   "rules": {
+    "label": "Decisions",
+    "title": "The house <em>rules.</em>",
+    "items": [
+     [
+      "The brand beats any outside rule.",
+      "Best practices only come in when they fit the guidelines."
+     ],
+     [
+      "AI builds, people decide.",
+      "It doesn’t replace creative work."
+     ],
+     [
+      "Warn, don’t block.",
+      "The Hub points out the problem and lets people go on."
+     ],
+     [
+      "Programs don’t get their own logo.",
+      "They all use the BioSyn brand and a signature color. That way, no parallel brands are born."
+     ],
+     [
+      "Working isn’t enough. It has to flow.",
+      "My reference for ease is Canva."
+     ],
+     [
+      "It applies to every material.",
+      "An improvement doesn’t stay only in presentations."
+     ],
+     [
+      "One doesn’t delay the other.",
+      "The editor and the layout engine are approved separately."
+     ],
+     [
+      "Draw before changing the look.",
+      "It avoids doing and undoing."
+     ],
+     [
+      "Publish only with approval.",
+      "Since the team started using it, everything is tested first."
+     ]
+    ]
+   },
+   "nums": {
+    "label": "The numbers, as a palette",
+    "items": [
+     [
+      "680",
+      "Code changes",
+      "From March 31 to December 29. Includes parts that later left the Hub."
+     ],
+     [
+      "74",
+      "Days working on the code",
+      "Different days with a recorded change."
+     ],
+     [
+      "57",
+      "Change packages",
+      "Also includes what left later."
+     ],
+     [
+      "20",
+      "Test scripts",
+      "They test the editor before each delivery."
+     ],
+     [
+      "12",
+      "Brand programs",
+      "Organized in Brand architecture."
+     ],
+     [
+      "8",
+      "Accounts when login launched",
+      "Me and 7 more people from marketing."
+     ]
+    ]
+   },
+   "team": {
+    "label": "The team",
+    "quote": "You’ve been promoted to official testers.",
+    "text": "That’s the line the team got the Hub with. The first three reports were a password that didn’t work, a PowerPoint that wasn’t generated and a material that only downloaded as PDF.",
+    "who": [
+     [
+      "Me",
+      "The problem, the brand architecture, the rules, the templates and what goes in or out. I tested, rejected and approved."
+     ],
+     [
+      "AI",
+      "Wrote almost all the code under my direction. I used Claude, and Antigravity for one part."
+     ],
+     [
+      "Marketing",
+      "The leadership followed and aligned the project. The team tested and gave feedback."
+     ],
+     [
+      "IT",
+      "Access permissions."
+     ]
+    ]
+   },
+   "learn": {
+    "label": "What I learned",
+    "big": "Automating chaos is still chaos. Only faster.",
+    "items": [
+     "Standardize before automating.",
+     "Centralize without locking people in.",
+     "Validate before scaling.",
+     "An automatic test doesn’t replace opening the file and looking.",
+     "AI is better at choosing than at drawing.",
+     "Accessibility doesn’t ask for another brand color. It asks you to know where each shade goes."
+    ]
+   },
+   "next": {
+    "label": "What’s next",
+    "cols": [
+     [
+      "Testing",
+      [
+       "Opening Photoshop and Illustrator files",
+       "Templates organized by category",
+       "Carousels cut cleanly into screens",
+       "Layout warnings in the editor",
+       "A single-number page"
+      ]
+     ],
+     [
+      "On the list",
+      [
+       "Changing the background in more templates",
+       "Editable shapes in PowerPoint",
+       "News and help inside the Hub",
+       "Opening contexts beyond the institutional one"
+      ]
+     ]
+    ]
+   }
+  }
+ }
+},
+  {
     id: 'floripa', cover: 'flo1', gallery: ['flo5', 'flo1', 'flo3', 'flo2'], behance: 'https://www.behance.net/gallery/224977839/Branding-Floripa',
     pt: {
       kind: 'Marca turística', year: '2025', title: 'Floripa', tagline: 'Energia que conecta.',
