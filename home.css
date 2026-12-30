@@ -83,12 +83,14 @@ h1 em,h2 em,h3 em{font-family:var(--serif);font-weight:400;font-style:italic;let
 .steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .step{padding:clamp(26px,3vw,40px);min-height:360px;display:flex;flex-direction:column;justify-content:flex-end}
 .step .n{position:absolute;top:22px;left:50%;transform:translateX(-50%);width:34px;height:34px;display:grid;place-items:center;border-radius:99px;background:rgba(255,255,255,.08);font-size:14px}
-.step .art{position:absolute;inset:60px 30px 150px;display:grid;place-items:center}
-.step .art svg{width:100%;height:100%;max-height:200px}
+.step .art{flex:1;display:grid;place-items:center;padding:34px 0 26px}
+.step .art svg{display:block;width:100%;height:auto;max-width:300px}
 .step h3{font-size:24px;letter-spacing:-.02em;margin-bottom:10px}
 .step p{margin:0;color:var(--mute);font-size:16px;max-width:42ch}
 .step:last-child{grid-column:1/-1;min-height:300px}
 @media(max-width:760px){.steps{grid-template-columns:1fr}.step{min-height:320px}}
+/* etapa 3, larga: texto à esquerda, desenho à direita */
+@media(min-width:761px){.step:last-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);grid-template-rows:auto auto auto;align-content:center;column-gap:clamp(28px,4vw,64px)}.step:last-child>*{grid-column:1}.step:last-child .n{position:static;transform:none;margin-bottom:22px}.step:last-child .art{padding:0;grid-column:2;grid-row:1/4}.step:last-child .art svg{max-width:none}}
 
 /* serviços */
 .serv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
@@ -159,3 +161,6 @@ footer small{color:var(--dim);font-size:13px}
 .chips-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .chips-list li{padding:6px 11px;border:1px solid var(--line);border-radius:99px;font-size:12.5px;color:var(--mute)}
 @media(max-width:860px){.about .side{max-width:420px}}
+
+/* a parte manuscrita do título fica sempre na linha de baixo */
+:is(h1,h2,h3)>em{display:block;text-wrap:balance}
